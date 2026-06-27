@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Changelog — Strait of Hormuz</title>
+<meta name="description" content="Version history and release notes for Strait of Hormuz.">
+<link rel="stylesheet" href="style.css">
+<style>
+.version-block {
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+  margin-bottom: 1.5rem;
+}
+.version-header {
+  display: flex; align-items: center; gap: 1rem;
+  padding: 1rem 1.25rem;
+  background: var(--bg2);
+  border-bottom: 1px solid var(--border);
+}
+.version-num {
+  font-family: var(--font-mono);
+  font-size: 1.1rem;
+  color: var(--green);
+}
+.version-date {
+  font-family: var(--font-mono);
+  font-size: .78rem;
+  color: var(--muted);
+  margin-left: auto;
+}
+.version-body { padding: 1.25rem; }
+.change-list { list-style: none; display: flex; flex-direction: column; gap: .6rem; }
+.change-list li { display: flex; gap: .75rem; align-items: flex-start; font-size: .92rem; }
+.change-tag {
+  font-family: var(--font-mono);
+  font-size: .65rem;
+  letter-spacing: .07em;
+  text-transform: uppercase;
+  padding: .15rem .45rem;
+  border-radius: 3px;
+  flex-shrink: 0;
+  margin-top: .2rem;
+}
+.tag-add  { background: #003a1a; color: var(--green);   border: 1px solid var(--green-dim); }
+.tag-fix  { background: #3a2000; color: var(--amber);   border: 1px solid var(--amber-dim); }
+.tag-chg  { background: #001a3a; color: #4db8ff;        border: 1px solid #005580; }
+.tag-rm   { background: #3a0000; color: var(--red);     border: 1px solid #882222; }
+</style>
+</head>
+<body>
+
+<nav>
+  <a class="nav-brand" href="index.html">◈ STRAIT OF HORMUZ</a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="how-to-play.html">How to Play</a></li>
+    <li><a href="ships.html">Ships</a></li>
+    <li><a href="press.html">Press</a></li>
+    <li><a href="privacy.html">Privacy</a></li>
+    <li><a href="support.html">Support</a></li>
+  </ul>
+</nav>
+
+<div class="page-header">
+  <p class="eyebrow">◈ Version History</p>
+  <h1>Changelog</h1>
+  <p>All notable changes to Strait of Hormuz. Most recent first.</p>
+</div>
+
+<main class="page" style="padding-top:0;">
+
+  <!-- UPCOMING -->
+  <section class="section">
+    <h2>Upcoming</h2>
+    <div class="version-block">
+      <div class="version-header">
+        <span class="version-num">1.1</span>
+        <span class="badge badge-amber">In Development</span>
+      </div>
+      <div class="version-body">
+        <ul class="change-list">
+          <li><span class="change-tag tag-add">Add</span><span>Game Center leaderboards — global distance &amp; kills rankings</span></li>
+          <li><span class="change-tag tag-add">Add</span><span>Achievements — legs cleared, threats destroyed milestones</span></li>
+          <li><span class="change-tag tag-add">Add</span><span>iCloud save sync across devices</span></li>
+          <li><span class="change-tag tag-add">Add</span><span>Localization — additional languages</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <hr class="divider">
+
+  <!-- 1.0 -->
+  <section class="section">
+    <h2>Released</h2>
+
+    <div class="version-block">
+      <div class="version-header">
+        <span class="version-num">1.0</span>
+        <span class="badge badge-green">Current</span>
+        <span class="version-date">2026</span>
+      </div>
+      <div class="version-body">
+        <p style="color:var(--muted); font-size:.88rem; margin-bottom:1rem;">Initial release.</p>
+        <ul class="change-list">
+          <li><span class="change-tag tag-add">Add</span><span><strong>App Tracking Transparency prompt</strong> — iOS 14+ ATT authorization requested on first foreground activation; AdMob starts after the user responds</span></li>
+          <li><span class="change-tag tag-add">Add</span><span><strong>Airdrop supply system</strong> — green repair (+HULL) and amber rearm (+AMMO) crates parachute down the corridor</span></li>
+          <li><span class="change-tag tag-add">Add</span><span><strong>Phase 6 juice</strong> — camera shake (SpriteKit camera node), stern particle wake, explosion ember bursts, Taptic Engine haptics on all meaningful events</span></li>
+          <li><span class="change-tag tag-add">Add</span><span><strong>Onboarding</strong> — 6-slide animated tutorial (corridor, steer, fire, radar, supplies, ready); first-launch gate</span></li>
+          <li><span class="change-tag tag-add">Add</span><span><strong>Meta-progression</strong> — SaveManager (salvage currency, unlocks, bests); MainMenuScene fleet browser; 3 unlockable hulls</span></li>
+          <li><span class="change-tag tag-add">Add</span><span><strong>DifficultyCurve</strong> — 4-leg × 90 s structure, tension meter, leg progress bar, checkpoint flash</span></li>
+          <li><span class="change-tag tag-add">Add</span><span><strong>Radar / fog system</strong> — descending sweep line, amber blips, ghost reveal, proximity full-reveal</span></li>
+          <li><span class="change-tag tag-add">Add</span><span><strong>Tomahawk fire system</strong> — tap (single missile) + hold 0.7 s (salvo of 3); tracking missiles with explosion animation</span></li>
+          <li><span class="change-tag tag-add">Add</span><span><strong>SoundManager</strong> — synthesized launch chirp, explosion boom, radar ping via AVAudioEngine; no audio file downloads</span></li>
+          <li><span class="change-tag tag-add">Add</span><span><strong>Drone swarm wave</strong> — 3 drones in staggered column, crossing behavior</span></li>
+          <li><span class="change-tag tag-add">Add</span><span><strong>2.5D visual pass</strong> — gradient volume shading, rim highlights, depth glow, vignette, cast shadows on all entities</span></li>
+          <li><span class="change-tag tag-add">Add</span><span><strong>Google AdMob banners</strong> — top + bottom adaptive banners; SKView inset between banners across all scenes</span></li>
+          <li><span class="change-tag tag-add">Add</span><span><strong>Charge regen</strong> — countermeasure charges refill over time (~3 s/charge); partial pip fill shows progress</span></li>
+          <li><span class="change-tag tag-add">Add</span><span><strong>UIScene lifecycle</strong> — SceneDelegate owns the window; programmatic scene configuration</span></li>
+          <li><span class="change-tag tag-add">Add</span><span><strong>Threats</strong> — sea mines (drift), patrol boats (homing), drone swarms; SpawnDirector with leg-weighted scheduling</span></li>
+          <li><span class="change-tag tag-add">Add</span><span><strong>CollisionSystem</strong> — player physics, damage/invulnerability, health bar, GameOverScene</span></li>
+          <li><span class="change-tag tag-add">Add</span><span><strong>Scrolling corridor</strong> — parallax two-layer water; virtual-analog one-thumb steering</span></li>
+          <li><span class="change-tag tag-add">Add</span><span><strong>HUD</strong> — health bar, charge pips, distance, tension meter, leg progress bar</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="footer-links">
+    <a href="index.html">Home</a>
+    <a href="how-to-play.html">How to Play</a>
+    <a href="ships.html">Ships</a>
+    <a href="press.html">Press Kit</a>
+    <a href="privacy.html">Privacy Policy</a>
+    <a href="support.html">Support</a>
+    <a href="changelog.html">Changelog</a>
+  </div>
+  <div>© 2026 Aralel · <a href="mailto:games@aralel.com">games@aralel.com</a></div>
+</footer>
+
+</body>
+</html>

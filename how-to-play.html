@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to Play — Strait of Hormuz</title>
+<meta name="description" content="Complete guide to controls, mechanics, and strategy for Strait of Hormuz.">
+<link rel="stylesheet" href="style.css">
+<style>
+.control-block {
+  background: var(--bg2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.5rem;
+  display: grid;
+  grid-template-columns: 64px 1fr;
+  gap: 1.25rem;
+  align-items: flex-start;
+}
+.ctrl-key {
+  background: var(--bg3);
+  border: 1px solid var(--green-dim);
+  border-radius: var(--radius);
+  font-family: var(--font-mono);
+  font-size: 1.6rem;
+  display: flex; align-items: center; justify-content: center;
+  width: 56px; height: 56px;
+  color: var(--green);
+  flex-shrink: 0;
+}
+.hud-item {
+  display: flex; gap: 1rem; align-items: flex-start;
+  padding: .9rem 0;
+  border-bottom: 1px solid var(--border);
+}
+.hud-item:last-child { border-bottom: none; }
+.hud-label {
+  font-family: var(--font-mono);
+  font-size: .78rem;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  color: var(--green);
+  min-width: 5rem;
+  flex-shrink: 0;
+}
+.tip-row {
+  display: flex; gap: .75rem; align-items: flex-start;
+  padding: .75rem 0;
+  border-bottom: 1px solid var(--border);
+}
+.tip-row:last-child { border-bottom: none; }
+.tip-num {
+  font-family: var(--font-mono);
+  font-size: .8rem;
+  color: var(--amber);
+  min-width: 1.5rem;
+  flex-shrink: 0;
+  margin-top: .1rem;
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <a class="nav-brand" href="index.html">◈ STRAIT OF HORMUZ</a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="how-to-play.html" class="active">How to Play</a></li>
+    <li><a href="ships.html">Ships</a></li>
+    <li><a href="press.html">Press</a></li>
+    <li><a href="privacy.html">Privacy</a></li>
+    <li><a href="support.html">Support</a></li>
+  </ul>
+</nav>
+
+<div class="page-header">
+  <p class="eyebrow">◈ Field Manual</p>
+  <h1>How to Play</h1>
+  <p>Everything you need to navigate the Strait and bring your crew home.</p>
+</div>
+
+<main class="page" style="padding-top:0;">
+
+  <!-- OBJECTIVE -->
+  <section class="section">
+    <h2>Objective</h2>
+    <p>Pilot your vessel north through the Strait of Hormuz — a narrow maritime corridor — across <strong>4 timed legs</strong> (~90 seconds each). Survive every leg and you've cleared the strait. Die and your salvage is banked toward your next run.</p>
+    <div class="notice green">
+      <strong>Permadeath.</strong> Each run is independent. There are no checkpoints you can reload — but salvage currency and ship unlocks persist forever across runs.
+    </div>
+  </section>
+
+  <hr class="divider">
+
+  <!-- CONTROLS -->
+  <section class="section">
+    <h2>Controls</h2>
+    <p style="color:var(--muted); margin-bottom:1.5rem;">Designed entirely for one thumb in portrait mode. Everything is a touch — no buttons.</p>
+
+    <div style="display:flex; flex-direction:column; gap:1rem;">
+      <div class="control-block">
+        <div class="ctrl-key">↕</div>
+        <div>
+          <h3>Steer</h3>
+          <p>Hold and drag anywhere in the lower screen. Your vessel eases toward your thumb's offset from where you first touched down — this is a <em>virtual-analog</em> stick, not a teleport. Release to slow down lateral movement. You can nudge up and down slightly as well.</p>
+        </div>
+      </div>
+
+      <div class="control-block">
+        <div class="ctrl-key">🎯</div>
+        <div>
+          <h3>Tap — Single Tomahawk</h3>
+          <p>A short tap (under 0.35 s) fires one Tomahawk missile at the nearest active threat. Costs <strong>1 charge</strong>. The missile tracks the target's real-time position — you don't need to aim. An amber ring pulses briefly at your tap point to confirm the launch.</p>
+        </div>
+      </div>
+
+      <div class="control-block">
+        <div class="ctrl-key">⏳</div>
+        <div>
+          <h3>Hold — Heavy Salvo</h3>
+          <p>Press and hold for <strong>0.7 seconds</strong>. An amber ring grows at your touch point as the salvo charges. Release (or wait for auto-fire) to launch up to <strong>3 Tomahawks</strong> simultaneously, each tracking a different threat. Costs <strong>2 charges</strong>. Best used against drone swarms or when multiple threats converge.</p>
+        </div>
+      </div>
+
+      <div class="control-block">
+        <div class="ctrl-key">📦</div>
+        <div>
+          <h3>Collect Airdrops</h3>
+          <p>No button — just steer into supply crates as they parachute down the corridor. Green crates restore hull HP (<strong>+HULL</strong>). Amber crates refill your magazine (<strong>+AMMO</strong>). A burst ring and floating label confirm collection. Crates are always visible — they're never hidden by radar fog.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <hr class="divider">
+
+  <!-- RADAR -->
+  <section class="section">
+    <h2>Reading the Radar</h2>
+    <p>The radar sweep is the green line that descends from top to bottom of the screen, then resets. It is your primary situational-awareness tool.</p>
+
+    <ol class="steps">
+      <li>
+        <div>
+          <h3>Amber Blips Appear</h3>
+          <p>As a threat enters the corridor, its radar blip flashes amber on the sweep line. This is your earliest warning — the threat is far away but inbound.</p>
+        </div>
+      </li>
+      <li>
+        <div>
+          <h3>Ghost Reveal on Sweep</h3>
+          <p>When the sweep line crosses a threat, it <em>ghost-reveals</em> as a translucent green silhouette. You can now see its type (mine / boat / drone) and heading — well before it reaches firing range. React early.</p>
+        </div>
+      </li>
+      <li>
+        <div>
+          <h3>Full Reveal at Close Range</h3>
+          <p>Within ~160 points of your vessel, the ghost fades and the threat snaps to full color. It's now close — fire immediately or manoeuvre to avoid.</p>
+        </div>
+      </li>
+    </ol>
+
+    <div class="notice" style="margin-top:1.5rem;">
+      <strong>Pro tip:</strong> Fire on ghost-revealed threats immediately. Missiles travel fast — a target at mid-corridor is a clean kill. Waiting until full reveal means the threat is almost on you.
+    </div>
+  </section>
+
+  <hr class="divider">
+
+  <!-- HUD -->
+  <section class="section">
+    <h2>HUD — What's on Screen</h2>
+    <div style="background:var(--bg2); border:1px solid var(--border); border-radius:var(--radius); padding:1.25rem;">
+      <div class="hud-item">
+        <span class="hud-label">Health Bar</span>
+        <span>Red horizontal bar at the top-left. Depletes on mine contact, boat collision, or drone strike. Empty = run over.</span>
+      </div>
+      <div class="hud-item">
+        <span class="hud-label">Charge Pips</span>
+        <span>Green circles showing your Tomahawk magazine. Pips drain on fire and regenerate automatically over ~3 seconds each. A partially-filled pip shows recharge progress. Grab amber airdrops for an instant full refill.</span>
+      </div>
+      <div class="hud-item">
+        <span class="hud-label">Distance</span>
+        <span>Metres traveled north. Your score is based on distance plus kills. Displayed in the top-right HUD and on the game-over card.</span>
+      </div>
+      <div class="hud-item">
+        <span class="hud-label">Leg Bar</span>
+        <span>Progress bar below the distance counter. Fills over ~90 seconds. When it fills, a checkpoint flash clears the board and starts the next leg.</span>
+      </div>
+      <div class="hud-item">
+        <span class="hud-label">Tension Meter</span>
+        <span>Bar that fills green → amber → red as nearby threats accumulate. High tension means many threats are close. At >85% it pulses — prioritise clearing the corridor.</span>
+      </div>
+    </div>
+  </section>
+
+  <hr class="divider">
+
+  <!-- LEGS -->
+  <section class="section">
+    <h2>The Four Legs</h2>
+    <p style="color:var(--muted);">Each leg lasts ~90 seconds. Clearing all four completes the strait.</p>
+    <div class="grid2">
+      <div class="card">
+        <h4>Leg 1 — Entry</h4>
+        <h3 style="color:var(--text);">Calm Waters</h3>
+        <p>Mines only. Slow spawn rate. Learn the steering and radar rhythm. Collect a supply crate if you see one.</p>
+      </div>
+      <div class="card">
+        <h4>Leg 2 — Patrol Zone</h4>
+        <h3 style="color:var(--text);">Patrol Boats Added</h3>
+        <p>Fast-attack craft start homing in. Practice double-tapping quickly to intercept before they close distance.</p>
+      </div>
+      <div class="card">
+        <h4>Leg 3 — Contested</h4>
+        <h3 style="color:var(--text);">Drone Swarms</h3>
+        <p>Drone waves cross in staggered columns. Use heavy salvo to hit multiple drones in one press. Tension spikes.</p>
+      </div>
+      <div class="card">
+        <h4>Leg 4 — Breakthrough</h4>
+        <h3 style="color:var(--text);">Maximum Intensity</h3>
+        <p>All threat types, tightest spawn intervals. One thumb, full focus. Clear this and you've made it through.</p>
+      </div>
+    </div>
+  </section>
+
+  <hr class="divider">
+
+  <!-- SALVAGE -->
+  <section class="section">
+    <h2>Salvage &amp; Progression</h2>
+    <p>Every run — win or lose — banks <em>salvage currency</em> based on three factors:</p>
+    <div class="grid3">
+      <div class="card">
+        <h3>📏 Distance</h3>
+        <p>Every metre north earns salvage. Go further, earn more.</p>
+      </div>
+      <div class="card">
+        <h3>💀 Threats Destroyed</h3>
+        <p>Each confirmed kill adds to your salvage tally.</p>
+      </div>
+      <div class="card">
+        <h3>🏁 Legs Cleared</h3>
+        <p>Checkpoint bonuses multiply your salvage for each leg you complete.</p>
+      </div>
+    </div>
+    <p style="margin-top:1.5rem;">Spend salvage in the fleet screen between runs to unlock the <strong>Patrol Boat</strong> (600◆) or <strong>Escort Frigate</strong> (1,500◆). See <a href="ships.html">Ships</a> for full stat details.</p>
+  </section>
+
+  <hr class="divider">
+
+  <!-- TIPS -->
+  <section class="section">
+    <h2>Survival Tips</h2>
+    <div style="background:var(--bg2); border:1px solid var(--border); border-radius:var(--radius); padding:1.25rem;">
+      <div class="tip-row"><span class="tip-num">01</span><span><strong>Fire early.</strong> Ghost-revealed threats are still far away. Missiles have time to intercept. Don't wait for the full reveal.</span></div>
+      <div class="tip-row"><span class="tip-num">02</span><span><strong>Save heavy salvo for swarms.</strong> A drone wave of three is the perfect heavy-salvo target. Two charges, three kills.</span></div>
+      <div class="tip-row"><span class="tip-num">03</span><span><strong>Charge pips regen — don't hoard.</strong> Firing often is fine. Charges refill in ~3 s. Going dry waiting for the perfect shot is worse.</span></div>
+      <div class="tip-row"><span class="tip-num">04</span><span><strong>Steer for airdrops proactively.</strong> If you see a green crate drifting and your hull is below half, go get it. A small detour beats a run-ending hit later.</span></div>
+      <div class="tip-row"><span class="tip-num">05</span><span><strong>Stay center by default.</strong> The corridor is narrow. Hugging a wall limits your escape routes when threats come from both sides.</span></div>
+      <div class="tip-row"><span class="tip-num">06</span><span><strong>Watch the tension meter.</strong> When it goes red, the corridor is saturated. Fire heavy salvo immediately and steer to open water.</span></div>
+      <div class="tip-row"><span class="tip-num">07</span><span><strong>Mines drift — predict, don't react.</strong> Mines move slowly and predictably. Fire at ghost-revealed mines as soon as the sweep crosses them.</span></div>
+    </div>
+  </section>
+
+  <div style="text-align:center; margin-top:2rem;">
+    <a href="index.html" class="btn btn-outline" style="margin-right:1rem;">← Back to Home</a>
+    <a href="ships.html" class="btn btn-primary">Choose Your Ship →</a>
+  </div>
+
+</main>
+
+<footer>
+  <div class="footer-links">
+    <a href="index.html">Home</a>
+    <a href="how-to-play.html">How to Play</a>
+    <a href="ships.html">Ships</a>
+    <a href="press.html">Press Kit</a>
+    <a href="privacy.html">Privacy Policy</a>
+    <a href="support.html">Support</a>
+    <a href="changelog.html">Changelog</a>
+  </div>
+  <div>© 2026 Aralel · <a href="mailto:games@aralel.com">games@aralel.com</a></div>
+</footer>
+
+</body>
+</html>
