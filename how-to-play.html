@@ -5,6 +5,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>How to Play — Strait of Hormuz</title>
 <meta name="description" content="Complete guide to controls, mechanics, and strategy for Strait of Hormuz.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="canonical" href="https://strait-of-hormuz.aralel.com/how-to-play.html">
+<link rel="alternate" hreflang="en" href="https://strait-of-hormuz.aralel.com/how-to-play.html">
+<link rel="alternate" hreflang="de" href="https://strait-of-hormuz.aralel.com/de/how-to-play.html">
+<link rel="alternate" hreflang="x-default" href="https://strait-of-hormuz.aralel.com/how-to-play.html">
 <link rel="stylesheet" href="style.css">
 <style>
 .control-block {
@@ -70,6 +75,7 @@
     <li><a href="press.html">Press</a></li>
     <li><a href="privacy.html">Privacy</a></li>
     <li><a href="support.html">Support</a></li>
+    <li class="nav-lang"><span class="lang-on">EN</span><a href="de/how-to-play.html" hreflang="de" lang="de">DE</a></li>
   </ul>
 </nav>
 
@@ -95,7 +101,41 @@
   <!-- CHOOSE YOUR SIDE -->
   <section class="section">
     <h2>Choose Your Side</h2>
-    <p>The first thing the game asks is whose colours you fly: <strong>Iran</strong> or the <strong>USA</strong>. Your vessel carries that flag at its stern for the rest of the run, and every hostile boat you meet flies the other one.</p>
+    <p>The first thing the game asks is whose colours you fly: <strong>Rome</strong> or <strong>Persia</strong>. Both are ancient empires, not modern states — no present-day country, government or national flag appears anywhere in the game. Your vessel carries that standard at its stern for the rest of the run, and every hostile boat you meet flies the other one.</p>
+    <div class="faction-grid" style="margin:1.5rem 0;">
+      <div class="faction-card rome">
+        <span class="faction-flag">
+          <picture>
+            <source srcset="assets/flag-rome.webp" type="image/webp">
+            <img src="assets/flag-rome.png" width="800" height="563" loading="lazy"
+                 alt="The Roman standard: a gold eagle over a war galley, ringed by a laurel wreath with SPQR and CLASSIS scrolls, on a crimson field.">
+          </picture>
+        </span>
+        <div class="faction-body">
+          <div class="faction-name">ROME</div>
+          <div class="faction-empire">The Roman Empire</div>
+          <p class="faction-blazon">A gold eagle over a war galley, ringed in laurel, on crimson.</p>
+          <div class="faction-fleet">CLASSIS ROMANA · IMPERIAL FLEET</div>
+          <div class="faction-line">SOUTHERN APPROACH · FAR FROM HOME</div>
+        </div>
+      </div>
+      <div class="faction-card persia">
+        <span class="faction-flag">
+          <picture>
+            <source srcset="assets/flag-persia.webp" type="image/webp">
+            <img src="assets/flag-persia.png" width="800" height="535" loading="lazy"
+                 alt="The Persian standard: a gold winged figure above a fleet of galleys over a wave border, on an imperial purple field.">
+          </picture>
+        </span>
+        <div class="faction-body">
+          <div class="faction-name">PERSIA</div>
+          <div class="faction-empire">The Persian Empire</div>
+          <p class="faction-blazon">A gold winged figure above a fleet of galleys, on imperial purple.</p>
+          <div class="faction-fleet">ROYAL FLEET OF THE GREAT KING</div>
+          <div class="faction-line">NORTHERN SHORE · HOME WATERS</div>
+        </div>
+      </div>
+    </div>
     <div class="notice green">
       <strong>It changes the flags, and nothing else.</strong> Both sides sail the same strait against the same mines, boats and drones — spawn rates, damage, salvage and scoring are identical either way. Tap the flag chip on the fleet screen to switch sides whenever you like.
     </div>
@@ -120,8 +160,8 @@
       <div class="control-block">
         <div class="ctrl-key">🎯</div>
         <div>
-          <h3>Tap — Single Tomahawk</h3>
-          <p>A short tap (under 0.35 s) fires one Tomahawk missile at the nearest active threat. Costs <strong>1 charge</strong>. The missile tracks the target's real-time position — you don't need to aim. An amber ring pulses briefly at your tap point to confirm the launch.</p>
+          <h3>Tap — Single Strike Missile</h3>
+          <p>A short tap (under 0.35 s) fires one strike missile at the nearest active threat. Costs <strong>1 charge</strong>. The missile tracks the target's real-time position — you don't need to aim. An amber ring pulses briefly at your tap point to confirm the launch.</p>
         </div>
       </div>
 
@@ -129,7 +169,7 @@
         <div class="ctrl-key">⏳</div>
         <div>
           <h3>Hold — Heavy Salvo</h3>
-          <p>Press and hold for <strong>0.7 seconds</strong>. An amber ring grows at your touch point as the salvo charges. Release (or wait for auto-fire) to launch up to <strong>3 Tomahawks</strong> simultaneously, each tracking a different threat. Costs <strong>2 charges</strong>. Best used against drone swarms or when multiple threats converge.</p>
+          <p>Press and hold for <strong>0.7 seconds</strong>. An amber ring grows at your touch point as the salvo charges. Release (or wait for auto-fire) to launch up to <strong>3 strike missiles</strong> simultaneously, each tracking a different threat. Costs <strong>2 charges</strong>. Best used against drone swarms or when multiple threats converge.</p>
         </div>
       </div>
 
@@ -188,7 +228,7 @@
       </div>
       <div class="hud-item">
         <span class="hud-label">Charge Pips</span>
-        <span>Green circles showing your Tomahawk magazine. Pips drain on fire and regenerate automatically over ~3 seconds each. A partially-filled pip shows recharge progress. Grab amber airdrops for an instant full refill.</span>
+        <span>Green circles showing your strike-missile magazine. Pips drain on fire and regenerate automatically over ~3 seconds each. A partially-filled pip shows recharge progress. Grab amber airdrops for an instant full refill.</span>
       </div>
       <div class="hud-item">
         <span class="hud-label">Distance</span>

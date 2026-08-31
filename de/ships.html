@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Schiffe — Strait of Hormuz</title>
+<meta name="description" content="Drei freischaltbare Rümpfe mit eigenem Spielgefühl. Sammle Bergungsgut und schalte Patrouillenboot und Eskortfregatte frei.">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="canonical" href="https://strait-of-hormuz.aralel.com/de/ships.html">
+<link rel="alternate" hreflang="en" href="https://strait-of-hormuz.aralel.com/ships.html">
+<link rel="alternate" hreflang="de" href="https://strait-of-hormuz.aralel.com/de/ships.html">
+<link rel="alternate" hreflang="x-default" href="https://strait-of-hormuz.aralel.com/ships.html">
+<link rel="stylesheet" href="../style.css">
+<style>
+.ship-hero {
+  background: var(--bg2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 2.5rem 2rem;
+  margin-bottom: 2rem;
+  position: relative;
+  overflow: hidden;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 2rem;
+  align-items: center;
+}
+@media (max-width:580px) { .ship-hero { grid-template-columns: 1fr; } }
+.ship-hero::before {
+  content: '';
+  position: absolute; top: 0; left: 0; right: 0; height: 3px;
+  background: linear-gradient(90deg, var(--green), var(--amber), transparent);
+}
+.ship-hero.locked::before {
+  background: linear-gradient(90deg, var(--amber-dim), transparent);
+}
+.ship-display {
+  width: 120px; height: 120px;
+  background: var(--bg3);
+  border: 1px solid var(--border);
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 3rem;
+  flex-shrink: 0;
+  box-shadow: 0 0 30px var(--green-glow);
+}
+.ship-display.locked { box-shadow: 0 0 20px #ffb84d20; }
+.ship-title {
+  font-family: var(--font-mono);
+  font-size: 1.6rem;
+  color: var(--green);
+  letter-spacing: .08em;
+  margin-bottom: .25rem;
+}
+.ship-tagline-lg { color: var(--muted); font-size: 1rem; margin-bottom: 1.25rem; }
+.stat-grid { display: flex; flex-direction: column; gap: .5rem; max-width: 340px; }
+.unlock-pill {
+  display: inline-flex; align-items: center; gap: .5rem;
+  font-family: var(--font-mono);
+  font-size: .8rem;
+  letter-spacing: .06em;
+  padding: .35rem .9rem;
+  border-radius: 20px;
+  margin-top: 1rem;
+}
+.unlock-pill.free { background: #003a1a; color: var(--green); border: 1px solid var(--green-dim); }
+.unlock-pill.locked-pill { background: #3a2000; color: var(--amber); border: 1px solid var(--amber-dim); }
+.compare-table th, .compare-table td { text-align: center; }
+.compare-table td:first-child, .compare-table th:first-child { text-align: left; }
+</style>
+</head>
+<body>
+
+<nav>
+  <a class="nav-brand" href="index.html">◈ STRAIT OF HORMUZ</a>
+  <ul class="nav-links">
+    <li><a href="index.html">Start</a></li>
+    <li><a href="how-to-play.html">Spielanleitung</a></li>
+    <li><a href="ships.html" class="active">Schiffe</a></li>
+    <li><a href="press.html">Presse</a></li>
+    <li><a href="privacy.html">Datenschutz</a></li>
+    <li><a href="support.html">Support</a></li>
+    <li class="nav-lang"><a href="../ships.html" hreflang="en" lang="en">EN</a><span class="lang-on">DE</span></li>
+  </ul>
+</nav>
+
+<div class="page-header">
+  <p class="eyebrow">◈ Flottenregister</p>
+  <h1>Schiffe</h1>
+  <p>Drei Rümpfe. Jeder Lauf bringt Bergungsgut, um sie freizuschalten. Jeder spielt sich anders.</p>
+</div>
+
+<main class="page" style="padding-top:0;">
+
+  <!-- TANKER -->
+  <div class="ship-hero">
+    <div>
+      <div class="ship-title">TANKER</div>
+      <div class="ship-tagline-lg">Langsam, zäh, verlässlich. Dein Startschiff.</div>
+      <div class="stat-grid">
+        <div class="stat-row"><span class="stat-label">Rumpf</span><div class="stat-track"><div class="stat-fill" style="width:90%"></div></div><span style="font-family:var(--font-mono);font-size:.75rem;color:var(--green);min-width:2rem;">9/10</span></div>
+        <div class="stat-row"><span class="stat-label">Tempo</span><div class="stat-track"><div class="stat-fill" style="width:35%"></div></div><span style="font-family:var(--font-mono);font-size:.75rem;color:var(--green);min-width:2rem;">3.5</span></div>
+        <div class="stat-row"><span class="stat-label">Wendigkeit</span><div class="stat-track"><div class="stat-fill" style="width:40%"></div></div><span style="font-family:var(--font-mono);font-size:.75rem;color:var(--green);min-width:2rem;">4/10</span></div>
+        <div class="stat-row"><span class="stat-label">Salve</span><div class="stat-track"><div class="stat-fill" style="width:55%"></div></div><span style="font-family:var(--font-mono);font-size:.75rem;color:var(--green);min-width:2rem;">5.5</span></div>
+      </div>
+      <span class="unlock-pill free">◈ GRATIS — Startrumpf</span>
+      <p style="margin-top:1.25rem; font-size:.92rem;">
+        Der Tanker ist die erste Wahl, solange du den Radar-Rhythmus lernst. Sein tiefer Rumpf steckt einiges weg und verzeiht Fehler.
+        Die träge Steuerung verlangt Vorausdenken — leite Ausweichmanöver früh ein. Das Magazin ist mittelgroß und reicht für die meisten Begegnungen.
+        <br><br>
+        <strong>Am besten für:</strong> Einsteiger, alle, denen Zähigkeit wichtiger ist als Tempo, und Läufe auf maximale Distanz.
+      </p>
+    </div>
+    <div class="ship-display">🛢</div>
+  </div>
+
+  <!-- PATROL BOAT -->
+  <div class="ship-hero locked">
+    <div>
+      <div style="display:flex;align-items:center;gap:.75rem;margin-bottom:.25rem;">
+        <div class="ship-title" style="color:var(--amber);">PATROUILLENBOOT</div>
+        <span class="badge badge-amber">Gesperrt</span>
+      </div>
+      <div class="ship-tagline-lg">Schnell, zerbrechlich, extrem wendig. Die Glaskanone.</div>
+      <div class="stat-grid">
+        <div class="stat-row"><span class="stat-label">Rumpf</span><div class="stat-track"><div class="stat-fill" style="width:40%"></div></div><span style="font-family:var(--font-mono);font-size:.75rem;color:var(--green);min-width:2rem;">4/10</span></div>
+        <div class="stat-row"><span class="stat-label">Tempo</span><div class="stat-track"><div class="stat-fill" style="width:95%"></div></div><span style="font-family:var(--font-mono);font-size:.75rem;color:var(--green);min-width:2rem;">9.5</span></div>
+        <div class="stat-row"><span class="stat-label">Wendigkeit</span><div class="stat-track"><div class="stat-fill" style="width:90%"></div></div><span style="font-family:var(--font-mono);font-size:.75rem;color:var(--green);min-width:2rem;">9/10</span></div>
+        <div class="stat-row"><span class="stat-label">Salve</span><div class="stat-track"><div class="stat-fill" style="width:60%"></div></div><span style="font-family:var(--font-mono);font-size:.75rem;color:var(--green);min-width:2rem;">6/10</span></div>
+      </div>
+      <span class="unlock-pill locked-pill">◆ 600 Bergungsgut zum Freischalten</span>
+      <p style="margin-top:1.25rem; font-size:.92rem;">
+        Das Patrouillenboot belohnt aggressives, selbstbewusstes Spiel. Die messerscharfe Steuerung lässt dich zwischen Bedrohungen hindurchfädeln, an denen ein Tanker scheitern würde.
+        Der Preis ist hart: Eine einzige Mine, der du nicht ausweichst, tut deutlich mehr weh. Meisterschaft heißt, den Bedrohungen zuvorzukommen, statt sie einzustecken.
+        <br><br>
+        <strong>Am besten für:</strong> Erfahrene Spielende, Punktejagden und alle, die den Korridor bei voller Fahrt spüren wollen.
+      </p>
+    </div>
+    <div class="ship-display locked" style="box-shadow:0 0 20px #ffb84d18; border-color:var(--amber-dim);">🚤</div>
+  </div>
+
+  <!-- ESCORT FRIGATE -->
+  <div class="ship-hero locked">
+    <div>
+      <div style="display:flex;align-items:center;gap:.75rem;margin-bottom:.25rem;">
+        <div class="ship-title" style="color:var(--amber);">ESKORTFREGATTE</div>
+        <span class="badge badge-amber">Gesperrt</span>
+      </div>
+      <div class="ship-tagline-lg">Ausgewogenes Kriegsschiff mit dem größten Flugkörper-Magazin.</div>
+      <div class="stat-grid">
+        <div class="stat-row"><span class="stat-label">Rumpf</span><div class="stat-track"><div class="stat-fill" style="width:70%"></div></div><span style="font-family:var(--font-mono);font-size:.75rem;color:var(--green);min-width:2rem;">7/10</span></div>
+        <div class="stat-row"><span class="stat-label">Tempo</span><div class="stat-track"><div class="stat-fill" style="width:60%"></div></div><span style="font-family:var(--font-mono);font-size:.75rem;color:var(--green);min-width:2rem;">6/10</span></div>
+        <div class="stat-row"><span class="stat-label">Wendigkeit</span><div class="stat-track"><div class="stat-fill" style="width:65%"></div></div><span style="font-family:var(--font-mono);font-size:.75rem;color:var(--green);min-width:2rem;">6.5</span></div>
+        <div class="stat-row"><span class="stat-label">Salve</span><div class="stat-track"><div class="stat-fill amber" style="width:100%"></div></div><span style="font-family:var(--font-mono);font-size:.75rem;color:var(--amber);min-width:2rem;">10/10</span></div>
+      </div>
+      <span class="unlock-pill locked-pill">◆ 1.500 Bergungsgut zum Freischalten</span>
+      <p style="margin-top:1.25rem; font-size:.92rem;">
+        Die Eskortfregatte ist der Rumpf fürs Endgame. Ein ausgewogenes Profil — nie die schnellste, nie die zäheste — aber ihr randvolles Flugkörper-Magazin lässt dich auch durch die dichtesten Korridore dauerfeuern, ohne je leerzulaufen.
+        Ihre schweren Salven zerlegen Drohnenschwärme, bevor die sich verteilen.
+        <br><br>
+        <strong>Am besten für:</strong> Versuche auf Etappe 4, Läufe mit hoher Abschusszahl und alle, die die ersten beiden Rümpfe beherrschen.
+      </p>
+    </div>
+    <div class="ship-display locked" style="box-shadow:0 0 20px #ffb84d18; border-color:var(--amber-dim);">⚓</div>
+  </div>
+
+  <!-- COMPARISON TABLE -->
+  <section class="section" style="margin-top:3rem;">
+    <h2>Direktvergleich</h2>
+    <table class="compare-table">
+      <thead>
+        <tr>
+          <th>Wert</th>
+          <th>Tanker</th>
+          <th>Patrouillenboot</th>
+          <th>Eskortfregatte</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>Rumpf</td><td>⬛⬛⬛⬛⬛⬛⬛⬛⬛░</td><td>⬛⬛⬛⬛░░░░░░</td><td>⬛⬛⬛⬛⬛⬛⬛░░░</td></tr>
+        <tr><td>Tempo</td><td>⬛⬛⬛░░░░░░░</td><td>⬛⬛⬛⬛⬛⬛⬛⬛⬛░</td><td>⬛⬛⬛⬛⬛⬛░░░░</td></tr>
+        <tr><td>Wendigkeit</td><td>⬛⬛⬛⬛░░░░░░</td><td>⬛⬛⬛⬛⬛⬛⬛⬛⬛░</td><td>⬛⬛⬛⬛⬛⬛░░░░</td></tr>
+        <tr><td>Magazin</td><td>⬛⬛⬛⬛⬛░░░░░</td><td>⬛⬛⬛⬛⬛⬛░░░░</td><td>⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛</td></tr>
+        <tr><td>Kosten</td><td style="color:var(--green);">Gratis</td><td style="color:var(--amber);">600 ◆</td><td style="color:var(--amber);">1.500 ◆</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- HOW TO EARN SALVAGE -->
+  <section class="section">
+    <h2>Bergungsgut verdienen</h2>
+    <div class="notice green">
+      Bergungsgut gibt es in jedem Lauf — auch wenn du schon auf Etappe 1 untergehst. Weiterspielen heißt weiterverdienen.
+    </div>
+    <div class="grid3" style="margin-top:1rem;">
+      <div class="card">
+        <h3>📏 Distanz</h3>
+        <p>Jeder Meter nach Norden erhöht dein Bergungsgut. Überlebenszeit zählt.</p>
+      </div>
+      <div class="card">
+        <h3>💥 Abschüsse</h3>
+        <p>Jede zerstörte Bedrohung bringt Bonus-Bergungsgut zusätzlich zur Distanz.</p>
+      </div>
+      <div class="card">
+        <h3>🏁 Checkpoints</h3>
+        <p>Jede geschaffte Etappe (1–4) bringt einen kräftigen Multiplikator-Bonus.</p>
+      </div>
+    </div>
+  </section>
+
+  <div style="text-align:center; margin-top:2rem;">
+    <a href="how-to-play.html" class="btn btn-outline" style="margin-right:1rem;">← Spielanleitung</a>
+    <a href="index.html" class="btn btn-primary">Gratis laden →</a>
+  </div>
+
+</main>
+
+<footer>
+  <div class="footer-links">
+    <a href="index.html">Start</a>
+    <a href="how-to-play.html">Spielanleitung</a>
+    <a href="ships.html">Schiffe</a>
+    <a href="press.html">Pressemappe</a>
+    <a href="privacy.html">Datenschutz</a>
+    <a href="support.html">Support</a>
+    <a href="changelog.html">Änderungen</a>
+  </div>
+  <div>© 2026 Aralel · <a href="mailto:games@aralel.com">games@aralel.com</a></div>
+</footer>
+
+</body>
+</html>

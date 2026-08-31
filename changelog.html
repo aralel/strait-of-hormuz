@@ -5,6 +5,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Changelog — Strait of Hormuz</title>
 <meta name="description" content="Version history and release notes for Strait of Hormuz.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="canonical" href="https://strait-of-hormuz.aralel.com/changelog.html">
+<link rel="alternate" hreflang="en" href="https://strait-of-hormuz.aralel.com/changelog.html">
+<link rel="alternate" hreflang="de" href="https://strait-of-hormuz.aralel.com/de/changelog.html">
+<link rel="alternate" hreflang="x-default" href="https://strait-of-hormuz.aralel.com/changelog.html">
 <link rel="stylesheet" href="style.css">
 <style>
 .version-block {
@@ -60,6 +65,7 @@
     <li><a href="press.html">Press</a></li>
     <li><a href="privacy.html">Privacy</a></li>
     <li><a href="support.html">Support</a></li>
+    <li class="nav-lang"><span class="lang-on">EN</span><a href="de/changelog.html" hreflang="de" lang="de">DE</a></li>
   </ul>
 </nav>
 
@@ -105,6 +111,8 @@
       <div class="version-body">
         <p style="color:var(--muted); font-size:.88rem; margin-bottom:1rem;">Initial release.</p>
         <ul class="change-list">
+          <li><span class="change-tag tag-add">Add</span><span><strong>Choose your side</strong> — Rome or Persia, picked on first launch and switchable from the fleet screen. Two ancient empires; the choice changes the standards and nothing else</span></li>
+          <li><span class="change-tag tag-add">Add</span><span><strong>Music</strong> — a neutral menu theme plus a per-side combat bed, crossfaded between scenes</span></li>
           <li><span class="change-tag tag-add">Add</span><span><strong>App Tracking Transparency prompt</strong> — iOS 14+ ATT authorization requested on first foreground activation; AdMob starts after the user responds</span></li>
           <li><span class="change-tag tag-add">Add</span><span><strong>Airdrop supply system</strong> — green repair (+HULL) and amber rearm (+AMMO) crates parachute down the corridor</span></li>
           <li><span class="change-tag tag-add">Add</span><span><strong>Phase 6 juice</strong> — camera shake (SpriteKit camera node), stern particle wake, explosion ember bursts, Taptic Engine haptics on all meaningful events</span></li>
@@ -112,8 +120,8 @@
           <li><span class="change-tag tag-add">Add</span><span><strong>Meta-progression</strong> — SaveManager (salvage currency, unlocks, bests); MainMenuScene fleet browser; 3 unlockable hulls</span></li>
           <li><span class="change-tag tag-add">Add</span><span><strong>DifficultyCurve</strong> — 4-leg × 90 s structure, tension meter, leg progress bar, checkpoint flash</span></li>
           <li><span class="change-tag tag-add">Add</span><span><strong>Radar / fog system</strong> — descending sweep line, amber blips, ghost reveal, proximity full-reveal</span></li>
-          <li><span class="change-tag tag-add">Add</span><span><strong>Tomahawk fire system</strong> — tap (single missile) + hold 0.7 s (salvo of 3); tracking missiles with explosion animation</span></li>
-          <li><span class="change-tag tag-add">Add</span><span><strong>SoundManager</strong> — synthesized launch chirp, explosion boom, radar ping via AVAudioEngine; no audio file downloads</span></li>
+          <li><span class="change-tag tag-add">Add</span><span><strong>Strike-missile fire system</strong> — tap (single missile) + hold 0.7 s (salvo of 3); tracking missiles with explosion animation</span></li>
+          <li><span class="change-tag tag-add">Add</span><span><strong>SoundManager</strong> — synthesized launch chirp, explosion boom, radar ping via AVAudioEngine; effects are generated, never downloaded</span></li>
           <li><span class="change-tag tag-add">Add</span><span><strong>Drone swarm wave</strong> — 3 drones in staggered column, crossing behavior</span></li>
           <li><span class="change-tag tag-add">Add</span><span><strong>2.5D visual pass</strong> — gradient volume shading, rim highlights, depth glow, vignette, cast shadows on all entities</span></li>
           <li><span class="change-tag tag-add">Add</span><span><strong>Google AdMob banners</strong> — top + bottom adaptive banners; SKView inset between banners across all scenes</span></li>

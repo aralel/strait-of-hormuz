@@ -5,6 +5,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Press Kit — Strait of Hormuz</title>
 <meta name="description" content="Press kit for Strait of Hormuz — fact sheet, description, features, and contact for media inquiries.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="canonical" href="https://strait-of-hormuz.aralel.com/press.html">
+<link rel="alternate" hreflang="en" href="https://strait-of-hormuz.aralel.com/press.html">
+<link rel="alternate" hreflang="de" href="https://strait-of-hormuz.aralel.com/de/press.html">
+<link rel="alternate" hreflang="x-default" href="https://strait-of-hormuz.aralel.com/press.html">
 <link rel="stylesheet" href="style.css">
 <style>
 .fact-table td:first-child {
@@ -72,6 +77,7 @@
     <li><a href="press.html" class="active">Press</a></li>
     <li><a href="privacy.html">Privacy</a></li>
     <li><a href="support.html">Support</a></li>
+    <li class="nav-lang"><span class="lang-on">EN</span><a href="de/press.html" hreflang="de" lang="de">DE</a></li>
   </ul>
 </nav>
 
@@ -104,10 +110,12 @@
         <tr><td>Release Date</td><td>2026</td></tr>
         <tr><td>Languages</td><td>English</td></tr>
         <tr><td>Engine</td><td>SpriteKit (Swift, no third-party game engine)</td></tr>
-        <tr><td>Audio</td><td>Fully synthesized — no audio file downloads</td></tr>
-        <tr><td>Art</td><td>100% programmatic (TextureFactory)</td></tr>
+        <tr><td>Audio</td><td>Synthesized effects (AVAudioEngine) + three bundled music tracks</td></tr>
+        <tr><td>Art</td><td>Programmatic (TextureFactory), except the two faction standards</td></tr>
+        <tr><td>Sides</td><td>Rome and Persia — ancient empires. No present-day country, government or national flag appears in the game.</td></tr>
         <tr><td>Contact</td><td><a href="mailto:games@aralel.com">games@aralel.com</a></td></tr>
-        <tr><td>Website</td><td><a href="index.html">aralel.github.io/strait-of-hormuz</a></td></tr>
+        <tr><td>Website</td><td><a href="https://strait-of-hormuz.aralel.com/">strait-of-hormuz.aralel.com</a> (English · <a href="de/press.html" lang="de">Deutsch</a>)</td></tr>
+        <tr><td>App Store</td><td><a href="https://apps.apple.com/app/id6785057111" target="_blank">apps.apple.com/app/id6785057111</a></td></tr>
       </tbody>
     </table>
   </section>
@@ -126,7 +134,7 @@
     <div class="notice green" style="font-size:.9rem; line-height:1.7;">
       Navigate the Strait of Hormuz — the world's most critical maritime chokepoint — in this one-thumb naval survival roguelike.<br><br>
       Pilot your vessel north through the narrow corridor, surviving escalating asymmetric threats: drifting sea mines, high-speed patrol boats, and drone swarms. Your radar is your eyes — watch the sweep line reveal what's lurking in the fog before it reaches you.<br><br>
-      TAP anywhere to fire a Tomahawk missile at the nearest threat. HOLD for a heavy salvo that targets up to three enemies at once. STEER by dragging your thumb. Intercept parachuted supply airdrops to repair your hull or refill your firepower.<br><br>
+      TAP anywhere to fire a strike missile at the nearest threat. HOLD for a heavy salvo that targets up to three enemies at once. STEER by dragging your thumb. Intercept parachuted supply airdrops to repair your hull or refill your firepower.<br><br>
       Three unlockable hulls. Four escalating legs. Permadeath. 3–7 minute runs. Designed for one hand, one thumb, in portrait.
     </div>
   </section>
@@ -142,7 +150,7 @@
       <li class="icon-item"><span class="icon">🚢</span><span><strong>Three unlockable hulls</strong> — Tanker (free), Patrol Boat (600◆), Escort Frigate (1,500◆) — with distinct HP/speed/magazine trade-offs.</span></li>
       <li class="icon-item"><span class="icon">💰</span><span><strong>Meta-progression:</strong> every run banks salvage currency. Spend between runs to unlock vessels in the fleet screen.</span></li>
       <li class="icon-item"><span class="icon">🎮</span><span><strong>One-thumb controls:</strong> virtual-analog steering + tap-to-fire + hold-for-salvo. Zero on-screen buttons.</span></li>
-      <li class="icon-item"><span class="icon">💥</span><span><strong>Full juice:</strong> camera shake, particle foam wake, Tomahawk tracking missiles, explosion embers, synthesized audio (no file downloads), Taptic Engine haptics.</span></li>
+      <li class="icon-item"><span class="icon">💥</span><span><strong>Full juice:</strong> camera shake, particle foam wake, tracking strike missiles, explosion embers, synthesized audio (no file downloads), Taptic Engine haptics.</span></li>
       <li class="icon-item"><span class="icon">📦</span><span><strong>Airdrop supply system:</strong> parachuted repair and rearm crates drift down the corridor.</span></li>
       <li class="icon-item"><span class="icon">🔒</span><span><strong>No account required.</strong> No login, no cloud, no personal data collected.</span></li>
     </ul>
@@ -172,14 +180,76 @@
   <!-- SCREENSHOTS -->
   <section class="section">
     <h2>Screenshots</h2>
-    <p style="color:var(--muted);">Screenshot assets for the 6.9" display (1320 × 2868 px @3x) will be added here prior to release. If you need screenshots for coverage before release, contact us and we'll send them directly.</p>
-    <div class="asset-grid" aria-hidden="true">
-      <div class="asset-thumb">📡<span>Fleet Screen</span></div>
-      <div class="asset-thumb">🌊<span>Radar Reveal</span></div>
-      <div class="asset-thumb">🚀<span>Missile Fire</span></div>
-      <div class="asset-thumb">📦<span>Airdrop</span></div>
-      <div class="asset-thumb">🏁<span>Checkpoint</span></div>
-      <div class="asset-thumb">📊<span>Game Over</span></div>
+    <p style="color:var(--muted);">Tap a frame to open it full size. Captured on iPhone in a live run; ad banners and the debug overlay are cropped out. For the full-resolution set (1320 × 2868 px @3x) or shots of a specific screen, <a href="mailto:games@aralel.com">ask us</a> and we'll send them directly.</p>
+    <div class="shot-strip"
+         data-label-close="Close"
+         data-label-prev="Previous screenshot"
+         data-label-next="Next screenshot"
+         data-label-title="Screenshot viewer"
+         data-label-of="of">
+      <button type="button" class="shot-thumb"
+              data-full="assets/shot-corridor.webp"
+              data-caption="Leg 1, 269 m in. The radar ring sweeps the lane while a mine drifts down the corridor and a shore fire burns off the port beam.">
+        <img src="assets/shot-corridor-thumb.webp" width="400" height="743" loading="lazy"
+             alt="The vessel running the dark corridor as the amber radar ring sweeps across the lane.">
+        <span class="shot-label">Radar Sweep</span>
+      </button>
+      <button type="button" class="shot-thumb"
+              data-full="assets/shot-strike.webp"
+              data-caption="A strike missile away and tracking. Full hull, three charges in the magazine, a mine holding station up the lane.">
+        <img src="assets/shot-strike-thumb.webp" width="400" height="744" loading="lazy"
+             alt="A strike missile climbing the corridor toward a drifting mine.">
+        <span class="shot-label">Strike Missile</span>
+      </button>
+      <button type="button" class="shot-thumb"
+              data-full="assets/shot-airdrop.webp"
+              data-caption="A supply crate parachutes into the lane. Steer into it — green crates repair the hull, amber crates refill the magazine.">
+        <img src="assets/shot-airdrop-thumb.webp" width="400" height="736" loading="lazy"
+             alt="A green repair crate descending under a parachute beside the vessel.">
+        <span class="shot-label">Airdrop</span>
+      </button>
+    </div>
+  </section>
+
+  <hr class="divider">
+
+  <!-- STANDARDS -->
+  <section class="section">
+    <h2>The Two Standards</h2>
+    <p style="color:var(--muted);">The player picks a side on first launch and can switch at any time. Both are <strong>ancient</strong> empires: no present-day country, government, armed service or national flag appears anywhere in the game, and the choice changes nothing but the flags — spawn rates, damage, salvage and scoring are identical either way.</p>
+    <div class="faction-grid">
+      <div class="faction-card rome">
+        <span class="faction-flag">
+          <picture>
+            <source srcset="assets/flag-rome.webp" type="image/webp">
+            <img src="assets/flag-rome.png" width="800" height="563" loading="lazy"
+                 alt="The Roman standard: a gold eagle over a war galley, ringed by a laurel wreath with SPQR and CLASSIS scrolls, on a crimson field.">
+          </picture>
+        </span>
+        <div class="faction-body">
+          <div class="faction-name">ROME</div>
+          <div class="faction-empire">The Roman Empire</div>
+          <p class="faction-blazon">A gold eagle over a war galley, ringed in laurel, on crimson.</p>
+          <div class="faction-fleet">CLASSIS ROMANA · IMPERIAL FLEET</div>
+          <div class="faction-line"><a href="assets/flag-rome.png" download>Download PNG · 1096 × 771</a></div>
+        </div>
+      </div>
+      <div class="faction-card persia">
+        <span class="faction-flag">
+          <picture>
+            <source srcset="assets/flag-persia.webp" type="image/webp">
+            <img src="assets/flag-persia.png" width="800" height="535" loading="lazy"
+                 alt="The Persian standard: a gold winged figure above a fleet of galleys over a wave border, on an imperial purple field.">
+          </picture>
+        </span>
+        <div class="faction-body">
+          <div class="faction-name">PERSIA</div>
+          <div class="faction-empire">The Persian Empire</div>
+          <p class="faction-blazon">A gold winged figure above a fleet of galleys, on imperial purple.</p>
+          <div class="faction-fleet">ROYAL FLEET OF THE GREAT KING</div>
+          <div class="faction-line"><a href="assets/flag-persia.png" download>Download PNG · 933 × 624</a></div>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -210,6 +280,8 @@
   </div>
   <div>© 2026 Aralel · <a href="mailto:games@aralel.com">games@aralel.com</a></div>
 </footer>
+
+<script src="gallery.js" defer></script>
 
 </body>
 </html>

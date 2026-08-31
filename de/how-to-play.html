@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Spielanleitung — Strait of Hormuz</title>
+<meta name="description" content="Vollständige Anleitung zu Steuerung, Mechaniken und Taktik in Strait of Hormuz.">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="canonical" href="https://strait-of-hormuz.aralel.com/de/how-to-play.html">
+<link rel="alternate" hreflang="en" href="https://strait-of-hormuz.aralel.com/how-to-play.html">
+<link rel="alternate" hreflang="de" href="https://strait-of-hormuz.aralel.com/de/how-to-play.html">
+<link rel="alternate" hreflang="x-default" href="https://strait-of-hormuz.aralel.com/how-to-play.html">
+<link rel="stylesheet" href="../style.css">
+<style>
+.control-block {
+  background: var(--bg2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.5rem;
+  display: grid;
+  grid-template-columns: 64px 1fr;
+  gap: 1.25rem;
+  align-items: flex-start;
+}
+.ctrl-key {
+  background: var(--bg3);
+  border: 1px solid var(--green-dim);
+  border-radius: var(--radius);
+  font-family: var(--font-mono);
+  font-size: 1.6rem;
+  display: flex; align-items: center; justify-content: center;
+  width: 56px; height: 56px;
+  color: var(--green);
+  flex-shrink: 0;
+}
+.hud-item {
+  display: flex; gap: 1rem; align-items: flex-start;
+  padding: .9rem 0;
+  border-bottom: 1px solid var(--border);
+}
+.hud-item:last-child { border-bottom: none; }
+.hud-label {
+  font-family: var(--font-mono);
+  font-size: .78rem;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  color: var(--green);
+  min-width: 5rem;
+  flex-shrink: 0;
+}
+.tip-row {
+  display: flex; gap: .75rem; align-items: flex-start;
+  padding: .75rem 0;
+  border-bottom: 1px solid var(--border);
+}
+.tip-row:last-child { border-bottom: none; }
+.tip-num {
+  font-family: var(--font-mono);
+  font-size: .8rem;
+  color: var(--amber);
+  min-width: 1.5rem;
+  flex-shrink: 0;
+  margin-top: .1rem;
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <a class="nav-brand" href="index.html">◈ STRAIT OF HORMUZ</a>
+  <ul class="nav-links">
+    <li><a href="index.html">Start</a></li>
+    <li><a href="how-to-play.html" class="active">Spielanleitung</a></li>
+    <li><a href="ships.html">Schiffe</a></li>
+    <li><a href="press.html">Presse</a></li>
+    <li><a href="privacy.html">Datenschutz</a></li>
+    <li><a href="support.html">Support</a></li>
+    <li class="nav-lang"><a href="../how-to-play.html" hreflang="en" lang="en">EN</a><span class="lang-on">DE</span></li>
+  </ul>
+</nav>
+
+<div class="page-header">
+  <p class="eyebrow">◈ Handbuch</p>
+  <h1>Spielanleitung</h1>
+  <p>Alles, was du brauchst, um die Meerenge zu durchfahren und deine Crew heimzubringen.</p>
+</div>
+
+<main class="page" style="padding-top:0;">
+
+  <!-- OBJECTIVE -->
+  <section class="section">
+    <h2>Ziel</h2>
+    <p>Steuere dein Schiff nordwärts durch die Straße von Hormus — einen schmalen Seekorridor — über <strong>4 Etappen auf Zeit</strong> (je ca. 90 Sekunden). Überstehst du alle, hast du die Meerenge bezwungen. Gehst du unter, wandert dein Bergungsgut trotzdem auf dein Konto für den nächsten Lauf.</p>
+    <div class="notice green">
+      <strong>Permadeath.</strong> Jeder Lauf steht für sich. Es gibt keinen Spielstand zum Nachladen — Bergungsgut und freigeschaltete Schiffe bleiben dir aber dauerhaft erhalten.
+    </div>
+  </section>
+
+  <hr class="divider">
+
+  <!-- CHOOSE YOUR SIDE -->
+  <section class="section">
+    <h2>Wähle deine Seite</h2>
+    <p>Als Erstes fragt das Spiel, wessen Farben du führst: <strong>Rom</strong> oder <strong>Persien</strong>. Beides sind antike Reiche, keine modernen Staaten — kein heutiges Land, keine Regierung und keine Nationalflagge kommt im Spiel vor. Dein Schiff führt diese Standarte für den Rest des Laufs am Heck, und jedes feindliche Boot führt die andere.</p>
+    <div class="faction-grid" style="margin:1.5rem 0;">
+      <div class="faction-card rome">
+        <span class="faction-flag">
+          <picture>
+            <source srcset="../assets/flag-rome.webp" type="image/webp">
+            <img src="../assets/flag-rome.png" width="800" height="563" loading="lazy"
+                 alt="Die römische Standarte: ein goldener Adler über einer Kriegsgaleere, umschlossen von einem Lorbeerkranz mit den Schriftbändern SPQR und CLASSIS, auf purpurrotem Grund.">
+          </picture>
+        </span>
+        <div class="faction-body">
+          <div class="faction-name">ROM</div>
+          <div class="faction-empire">Das Römische Reich</div>
+          <p class="faction-blazon">Ein goldener Adler über einer Kriegsgaleere, in Lorbeer gefasst, auf Purpurrot.</p>
+          <div class="faction-fleet">CLASSIS ROMANA · KAISERLICHE FLOTTE</div>
+          <div class="faction-line">ANFAHRT VON SÜDEN · FERN DER HEIMAT</div>
+        </div>
+      </div>
+      <div class="faction-card persia">
+        <span class="faction-flag">
+          <picture>
+            <source srcset="../assets/flag-persia.webp" type="image/webp">
+            <img src="../assets/flag-persia.png" width="800" height="535" loading="lazy"
+                 alt="Die persische Standarte: eine goldene Flügelgestalt über einer Flotte von Galeeren und einer Wellenbordüre, auf kaiserlichem Purpur.">
+          </picture>
+        </span>
+        <div class="faction-body">
+          <div class="faction-name">PERSIEN</div>
+          <div class="faction-empire">Das Persische Reich</div>
+          <p class="faction-blazon">Eine goldene Flügelgestalt über einer Flotte von Galeeren, auf kaiserlichem Purpur.</p>
+          <div class="faction-fleet">KÖNIGLICHE FLOTTE DES GROSSKÖNIGS</div>
+          <div class="faction-line">NÖRDLICHES UFER · HEIMISCHE GEWÄSSER</div>
+        </div>
+      </div>
+    </div>
+    <div class="notice green">
+      <strong>Es ändert die Flaggen und sonst nichts.</strong> Beide Seiten fahren dieselbe Meerenge gegen dieselben Minen, Boote und Drohnen — Spawn-Raten, Schaden, Bergungsgut und Wertung sind identisch. Tippe im Flottenbildschirm auf das Flaggen-Feld, um jederzeit die Seite zu wechseln.
+    </div>
+  </section>
+
+  <hr class="divider">
+
+  <!-- CONTROLS -->
+  <section class="section">
+    <h2>Steuerung</h2>
+    <p style="color:var(--muted); margin-bottom:1.5rem;">Komplett für einen Daumen im Hochformat entworfen. Alles läuft über Berührungen — keine Schaltflächen.</p>
+
+    <div style="display:flex; flex-direction:column; gap:1rem;">
+      <div class="control-block">
+        <div class="ctrl-key">↕</div>
+        <div>
+          <h3>Steuern</h3>
+          <p>Halte und ziehe irgendwo im unteren Bildschirmbereich. Dein Schiff zieht in Richtung des Versatzes zwischen deinem Daumen und dem Punkt, an dem du aufgesetzt hast — das ist ein <em>virtueller Analogstick</em>, kein Sprung an die Fingerposition. Lässt du los, klingt die Seitwärtsbewegung aus. Ein wenig hoch und runter geht auch.</p>
+        </div>
+      </div>
+
+      <div class="control-block">
+        <div class="ctrl-key">🎯</div>
+        <div>
+          <h3>Tippen — einzelner Lenkflugkörper</h3>
+          <p>Ein kurzes Tippen (unter 0,35 s) schickt einen Lenkflugkörper auf die nächste aktive Bedrohung. Kostet <strong>1 Ladung</strong>. Der Flugkörper verfolgt die Zielposition in Echtzeit — zielen musst du nicht. Ein bernsteinfarbener Ring pulst kurz an deinem Tippunkt und bestätigt den Start.</p>
+        </div>
+      </div>
+
+      <div class="control-block">
+        <div class="ctrl-key">⏳</div>
+        <div>
+          <h3>Halten — schwere Salve</h3>
+          <p>Drücke und halte <strong>0,7 Sekunden</strong>. Ein bernsteinfarbener Ring wächst an deinem Berührungspunkt, während die Salve lädt. Lass los (oder warte auf den Selbstauslöser), und bis zu <strong>3 Lenkflugkörper</strong> starten gleichzeitig, jeder auf ein eigenes Ziel. Kostet <strong>2 Ladungen</strong>. Am besten gegen Drohnenschwärme oder wenn mehrere Bedrohungen zusammenlaufen.</p>
+        </div>
+      </div>
+
+      <div class="control-block">
+        <div class="ctrl-key">📦</div>
+        <div>
+          <h3>Abwürfe einsammeln</h3>
+          <p>Keine Taste — steuere einfach in die Versorgungskisten, die am Fallschirm durch den Korridor sinken. Grüne Kisten setzen Rumpf-HP instand (<strong>+HULL</strong>). Bernsteinfarbene füllen dein Magazin (<strong>+AMMO</strong>). Ein aufblitzender Ring und eine kurze Einblendung bestätigen die Aufnahme. Kisten sind immer sichtbar — der Radarnebel verdeckt sie nie.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <hr class="divider">
+
+  <!-- RADAR -->
+  <section class="section">
+    <h2>Das Radar lesen</h2>
+    <p>Der Radar-Suchlauf ist die grüne Linie, die von oben nach unten über den Bildschirm wandert und dann wieder oben beginnt. Sie ist dein wichtigstes Lagebild.</p>
+
+    <ol class="steps">
+      <li>
+        <div>
+          <h3>Bernsteinfarbene Blips erscheinen</h3>
+          <p>Betritt eine Bedrohung den Korridor, blinkt ihr Blip bernsteinfarben auf der Suchlinie. Das ist deine früheste Warnung — noch weit weg, aber im Anmarsch.</p>
+        </div>
+      </li>
+      <li>
+        <div>
+          <h3>Schemenhafte Enthüllung im Suchlauf</h3>
+          <p>Überstreicht die Suchlinie eine Bedrohung, erscheint sie als durchscheinender grüner <em>Schemen</em>. Jetzt siehst du Typ (Mine / Boot / Drohne) und Kurs — lange bevor sie in Schussweite ist. Reagiere früh.</p>
+        </div>
+      </li>
+      <li>
+        <div>
+          <h3>Volle Sicht auf kurze Distanz</h3>
+          <p>Innerhalb von etwa 160 Punkten um dein Schiff verblasst der Schemen und die Bedrohung erscheint in voller Farbe. Jetzt ist sie nah — sofort feuern oder ausweichen.</p>
+        </div>
+      </li>
+    </ol>
+
+    <div class="notice" style="margin-top:1.5rem;">
+      <strong>Profi-Tipp:</strong> Feuere sofort auf schemenhaft enthüllte Ziele. Flugkörper sind schnell — ein Ziel auf halber Korridorhöhe ist ein sauberer Abschuss. Wartest du auf die volle Sicht, steht die Bedrohung praktisch schon vor dir.
+    </div>
+  </section>
+
+  <hr class="divider">
+
+  <!-- HUD -->
+  <section class="section">
+    <h2>HUD — was auf dem Bildschirm steht</h2>
+    <div style="background:var(--bg2); border:1px solid var(--border); border-radius:var(--radius); padding:1.25rem;">
+      <div class="hud-item">
+        <span class="hud-label">Rumpfleiste</span>
+        <span>Rote waagerechte Leiste oben links. Sinkt bei Minenkontakt, Bootskollision oder Drohnentreffer. Leer = Lauf beendet.</span>
+      </div>
+      <div class="hud-item">
+        <span class="hud-label">Ladungspunkte</span>
+        <span>Grüne Kreise, die dein Flugkörper-Magazin zeigen. Sie leeren sich beim Feuern und laden sich automatisch in je etwa 3 Sekunden wieder auf. Ein teilweise gefüllter Punkt zeigt den Ladefortschritt. Bernsteinfarbene Abwürfe füllen sofort komplett auf.</span>
+      </div>
+      <div class="hud-item">
+        <span class="hud-label">Distanz</span>
+        <span>Zurückgelegte Meter nach Norden. Deine Punktzahl ergibt sich aus Distanz plus Abschüssen. Sie steht rechts oben im HUD und auf der Abschlusskarte.</span>
+      </div>
+      <div class="hud-item">
+        <span class="hud-label">Etappenleiste</span>
+        <span>Fortschrittsbalken unter dem Distanzzähler. Füllt sich in etwa 90 Sekunden. Ist er voll, räumt ein Checkpoint-Blitz das Feld und die nächste Etappe beginnt.</span>
+      </div>
+      <div class="hud-item">
+        <span class="hud-label">Spannungsanzeige</span>
+        <span>Leiste, die sich grün → bernstein → rot füllt, je mehr Bedrohungen in der Nähe sind. Hohe Spannung heißt: viel Feind, wenig Platz. Ab 85 % pulsiert sie — dann hat Aufräumen Vorrang.</span>
+      </div>
+    </div>
+  </section>
+
+  <hr class="divider">
+
+  <!-- LEGS -->
+  <section class="section">
+    <h2>Die vier Etappen</h2>
+    <p style="color:var(--muted);">Jede Etappe dauert etwa 90 Sekunden. Wer alle vier schafft, hat die Meerenge durchquert.</p>
+    <div class="grid2">
+      <div class="card">
+        <h4>Etappe 1 — Einfahrt</h4>
+        <h3 style="color:var(--text);">Ruhige See</h3>
+        <p>Nur Minen, in großen Abständen. Finde deinen Rhythmus aus Steuern und Radarlesen. Nimm eine Versorgungskiste mit, wenn du eine siehst.</p>
+      </div>
+      <div class="card">
+        <h4>Etappe 2 — Patrouillenzone</h4>
+        <h3 style="color:var(--text);">Patrouillenboote kommen dazu</h3>
+        <p>Schnellboote halten auf dich zu. Übe das schnelle Doppeltippen, um sie abzufangen, bevor sie heran sind.</p>
+      </div>
+      <div class="card">
+        <h4>Etappe 3 — Umkämpft</h4>
+        <h3 style="color:var(--text);">Drohnenschwärme</h3>
+        <p>Drohnenwellen kreuzen in versetzten Reihen. Nimm die schwere Salve, um mehrere auf einmal zu treffen. Die Spannung schnellt hoch.</p>
+      </div>
+      <div class="card">
+        <h4>Etappe 4 — Durchbruch</h4>
+        <h3 style="color:var(--text);">Maximale Dichte</h3>
+        <p>Alle Bedrohungsarten, kürzeste Spawn-Abstände. Ein Daumen, volle Konzentration. Wer hier durchkommt, hat es geschafft.</p>
+      </div>
+    </div>
+  </section>
+
+  <hr class="divider">
+
+  <!-- SALVAGE -->
+  <section class="section">
+    <h2>Bergungsgut &amp; Fortschritt</h2>
+    <p>Jeder Lauf — ob gewonnen oder verloren — bringt <em>Bergungsgut</em> auf dein Konto, berechnet aus drei Faktoren:</p>
+    <div class="grid3">
+      <div class="card">
+        <h3>📏 Distanz</h3>
+        <p>Jeder Meter nach Norden zahlt sich aus. Weiter kommen heißt mehr verdienen.</p>
+      </div>
+      <div class="card">
+        <h3>💀 Zerstörte Bedrohungen</h3>
+        <p>Jeder bestätigte Abschuss erhöht dein Bergungsgut.</p>
+      </div>
+      <div class="card">
+        <h3>🏁 Geschaffte Etappen</h3>
+        <p>Für jede abgeschlossene Etappe gibt es einen Checkpoint-Bonus, der dein Bergungsgut vervielfacht.</p>
+      </div>
+    </div>
+    <p style="margin-top:1.5rem;">Gib dein Bergungsgut zwischen den Läufen im Flottenbildschirm aus und schalte das <strong>Patrouillenboot</strong> (600◆) oder die <strong>Eskortfregatte</strong> (1.500◆) frei. Alle Werte findest du unter <a href="ships.html">Schiffe</a>.</p>
+  </section>
+
+  <hr class="divider">
+
+  <!-- TIPS -->
+  <section class="section">
+    <h2>Überlebenstipps</h2>
+    <div style="background:var(--bg2); border:1px solid var(--border); border-radius:var(--radius); padding:1.25rem;">
+      <div class="tip-row"><span class="tip-num">01</span><span><strong>Feuere früh.</strong> Schemenhaft enthüllte Ziele sind noch weit weg. Deine Flugkörper haben Zeit zum Abfangen. Warte nicht auf die volle Sicht.</span></div>
+      <div class="tip-row"><span class="tip-num">02</span><span><strong>Heb dir die schwere Salve für Schwärme auf.</strong> Eine Welle aus drei Drohnen ist das perfekte Ziel. Zwei Ladungen, drei Abschüsse.</span></div>
+      <div class="tip-row"><span class="tip-num">03</span><span><strong>Ladungen wachsen nach — spare nicht.</strong> Oft feuern ist völlig in Ordnung. Eine Ladung ist in etwa 3 s zurück. Leer dazustehen, weil du auf den perfekten Schuss gewartet hast, ist schlimmer.</span></div>
+      <div class="tip-row"><span class="tip-num">04</span><span><strong>Steuere Abwürfe bewusst an.</strong> Treibt eine grüne Kiste vorbei und dein Rumpf steht unter der Hälfte, hol sie dir. Ein kleiner Umweg ist besser als der Treffer, der den Lauf beendet.</span></div>
+      <div class="tip-row"><span class="tip-num">05</span><span><strong>Bleib grundsätzlich mittig.</strong> Der Korridor ist eng. Klebst du an einer Wand, fehlen dir die Fluchtwege, wenn es von beiden Seiten kommt.</span></div>
+      <div class="tip-row"><span class="tip-num">06</span><span><strong>Behalte die Spannungsanzeige im Auge.</strong> Wird sie rot, ist der Korridor voll. Schwere Salve raus und ab in freies Wasser.</span></div>
+      <div class="tip-row"><span class="tip-num">07</span><span><strong>Minen treiben — rechne voraus, statt zu reagieren.</strong> Minen bewegen sich langsam und berechenbar. Feuere auf sie, sobald die Suchlinie sie enthüllt hat.</span></div>
+    </div>
+  </section>
+
+  <div style="text-align:center; margin-top:2rem;">
+    <a href="index.html" class="btn btn-outline" style="margin-right:1rem;">← Zurück zum Start</a>
+    <a href="ships.html" class="btn btn-primary">Schiff wählen →</a>
+  </div>
+
+</main>
+
+<footer>
+  <div class="footer-links">
+    <a href="index.html">Start</a>
+    <a href="how-to-play.html">Spielanleitung</a>
+    <a href="ships.html">Schiffe</a>
+    <a href="press.html">Pressemappe</a>
+    <a href="privacy.html">Datenschutz</a>
+    <a href="support.html">Support</a>
+    <a href="changelog.html">Änderungen</a>
+  </div>
+  <div>© 2026 Aralel · <a href="mailto:games@aralel.com">games@aralel.com</a></div>
+</footer>
+
+</body>
+</html>

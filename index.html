@@ -8,6 +8,11 @@
 <meta property="og:title" content="Strait of Hormuz — Naval Combat Roguelike">
 <meta property="og:description" content="One thumb. Endless strait. Navigate the world's most dangerous maritime chokepoint.">
 <meta property="og:type" content="website">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="canonical" href="https://strait-of-hormuz.aralel.com/">
+<link rel="alternate" hreflang="en" href="https://strait-of-hormuz.aralel.com/">
+<link rel="alternate" hreflang="de" href="https://strait-of-hormuz.aralel.com/de/">
+<link rel="alternate" hreflang="x-default" href="https://strait-of-hormuz.aralel.com/">
 <link rel="stylesheet" href="style.css">
 <style>
 /* index-specific extras */
@@ -108,6 +113,7 @@
     <li><a href="press.html">Press</a></li>
     <li><a href="privacy.html">Privacy</a></li>
     <li><a href="support.html">Support</a></li>
+    <li class="nav-lang"><span class="lang-on">EN</span><a href="de/index.html" hreflang="de" lang="de">DE</a></li>
   </ul>
 </nav>
 
@@ -125,7 +131,7 @@
   </div>
 
   <div style="margin-bottom:2rem;">
-    <a href="https://apps.apple.com/app/6785057111" target="_blank" class="appstore-badge" aria-label="Download on the App Store">
+    <a href="https://apps.apple.com/app/id6785057111" target="_blank" class="appstore-badge" aria-label="Download on the App Store">
       <svg width="28" height="28" viewBox="0 0 28 28" fill="none" aria-hidden="true">
         <path d="M14 4C9.582 4 6 7.582 6 12C6 16.418 9.582 20 14 20C18.418 20 22 16.418 22 12C22 7.582 18.418 4 14 4ZM16.5 12.866L12.5 15.196C12.191 15.374 11.75 15.16 11.75 14.33V9.67C11.75 8.84 12.191 8.626 12.5 8.804L16.5 11.134C16.809 11.312 16.809 12.688 16.5 12.866Z" fill="white"/>
       </svg>
@@ -247,7 +253,7 @@
         <div class="threat-icon">🚤</div>
         <div>
           <h3>Patrol Boats</h3>
-          <p>Fast-attack craft that home in on your position. Require quick Tomahawk responses.</p>
+          <p>Fast-attack craft that home in on your position. Require quick missile responses.</p>
         </div>
       </div>
       <div class="threat-card">
@@ -257,6 +263,40 @@
           <p>Three drones cross in staggered formation. High target count, tight timing.</p>
         </div>
       </div>
+    </div>
+  </section>
+
+  <!-- SCREENSHOTS -->
+  <section class="section">
+    <h2>From the Corridor</h2>
+    <p style="color:var(--muted); margin-bottom:1.5rem;">Tap a frame to open it full size. Captured on iPhone, portrait, in a live run.</p>
+    <div class="shot-strip"
+         data-label-close="Close"
+         data-label-prev="Previous screenshot"
+         data-label-next="Next screenshot"
+         data-label-title="Screenshot viewer"
+         data-label-of="of">
+      <button type="button" class="shot-thumb"
+              data-full="assets/shot-corridor.webp"
+              data-caption="Leg 1, 269 m in. The radar ring sweeps the lane while a mine drifts down the corridor and a shore fire burns off the port beam.">
+        <img src="assets/shot-corridor-thumb.webp" width="400" height="743" loading="lazy"
+             alt="The vessel running the dark corridor as the amber radar ring sweeps across the lane.">
+        <span class="shot-label">Radar Sweep</span>
+      </button>
+      <button type="button" class="shot-thumb"
+              data-full="assets/shot-strike.webp"
+              data-caption="A strike missile away and tracking. Full hull, three charges in the magazine, a mine holding station up the lane.">
+        <img src="assets/shot-strike-thumb.webp" width="400" height="744" loading="lazy"
+             alt="A strike missile climbing the corridor toward a drifting mine.">
+        <span class="shot-label">Strike Missile</span>
+      </button>
+      <button type="button" class="shot-thumb"
+              data-full="assets/shot-airdrop.webp"
+              data-caption="A supply crate parachutes into the lane. Steer into it — green crates repair the hull, amber crates refill the magazine.">
+        <img src="assets/shot-airdrop-thumb.webp" width="400" height="736" loading="lazy"
+             alt="A green repair crate descending under a parachute beside the vessel.">
+        <span class="shot-label">Airdrop</span>
+      </button>
     </div>
   </section>
 
@@ -270,7 +310,7 @@
       </div>
       <div class="card">
         <h3>🎯 Tap to Fire</h3>
-        <p>Single tap launches one Tomahawk at the nearest threat (1 charge). The missile tracks in real time — just fire and steer.</p>
+        <p>Single tap launches one strike missile at the nearest threat (1 charge). The missile tracks in real time — just fire and steer.</p>
       </div>
       <div class="card">
         <h3>⚡ Hold for Salvo</h3>
@@ -280,6 +320,49 @@
         <h3>📦 Grab Airdrops</h3>
         <p>Parachuted supply crates drift down the corridor. Steer into green crates for hull repairs (<strong>+HULL</strong>) or amber crates to refill your magazine (<strong>+AMMO</strong>).</p>
       </div>
+    </div>
+  </section>
+
+  <!-- CHOOSE YOUR SIDE -->
+  <section class="section">
+    <h2>Choose Your Side</h2>
+    <p style="color:var(--muted); margin-bottom:1.5rem;">Rome or Persia — two ancient empires, one strait. Your vessel flies that standard at its stern; every hostile boat flies the other.</p>
+    <div class="faction-grid">
+      <div class="faction-card rome">
+        <span class="faction-flag">
+          <picture>
+            <source srcset="assets/flag-rome.webp" type="image/webp">
+            <img src="assets/flag-rome.png" width="800" height="563" loading="lazy"
+                 alt="The Roman standard: a gold eagle over a war galley, ringed by a laurel wreath with SPQR and CLASSIS scrolls, on a crimson field.">
+          </picture>
+        </span>
+        <div class="faction-body">
+          <div class="faction-name">ROME</div>
+          <div class="faction-empire">The Roman Empire</div>
+          <p class="faction-blazon">A gold eagle over a war galley, ringed in laurel, on crimson.</p>
+          <div class="faction-fleet">CLASSIS ROMANA · IMPERIAL FLEET</div>
+          <div class="faction-line">SOUTHERN APPROACH · FAR FROM HOME</div>
+        </div>
+      </div>
+      <div class="faction-card persia">
+        <span class="faction-flag">
+          <picture>
+            <source srcset="assets/flag-persia.webp" type="image/webp">
+            <img src="assets/flag-persia.png" width="800" height="535" loading="lazy"
+                 alt="The Persian standard: a gold winged figure above a fleet of galleys over a wave border, on an imperial purple field.">
+          </picture>
+        </span>
+        <div class="faction-body">
+          <div class="faction-name">PERSIA</div>
+          <div class="faction-empire">The Persian Empire</div>
+          <p class="faction-blazon">A gold winged figure above a fleet of galleys, on imperial purple.</p>
+          <div class="faction-fleet">ROYAL FLEET OF THE GREAT KING</div>
+          <div class="faction-line">NORTHERN SHORE · HOME WATERS</div>
+        </div>
+      </div>
+    </div>
+    <div class="notice green" style="margin-top:1.5rem;">
+      <strong>It changes the flags, and nothing else.</strong> Both sides sail the same strait against the same mines, boats and drones — spawn rates, damage, salvage and scoring are identical either way. Switch sides any time from the fleet screen.
     </div>
   </section>
 
@@ -322,7 +405,7 @@
   <div class="cta-band">
     <h2 style="margin-bottom:.5rem;">Enter the Strait</h2>
     <p style="color:var(--muted); margin: 0 auto 1.5rem; max-width:45ch;">Free to download. No sign-in. No in-app purchases. Just you, your radar, and the corridor.</p>
-    <a href="https://apps.apple.com/app/6785057111" target="_blank" class="btn btn-primary">Download Free on the App Store</a>
+    <a href="https://apps.apple.com/app/id6785057111" target="_blank" class="btn btn-primary">Download Free on the App Store</a>
     <div style="margin-top:1.25rem; font-size:.82rem; color:var(--muted); font-family:var(--font-mono);">
       iOS 17.0+ · iPhone only · Portrait
     </div>
@@ -342,6 +425,8 @@
   </div>
   <div>© 2026 Aralel · <a href="mailto:games@aralel.com">games@aralel.com</a></div>
 </footer>
+
+<script src="gallery.js" defer></script>
 
 </body>
 </html>

@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Strait of Hormuz — Marine-Roguelike</title>
+<meta name="description" content="Ein Daumen. Endlose Meerenge. Überlebe Minen, Patrouillenboote und Drohnenschwärme in diesem Hochkant-Marine-Roguelike für das iPhone.">
+<meta property="og:title" content="Strait of Hormuz — Marine-Roguelike">
+<meta property="og:description" content="Ein Daumen. Endlose Meerenge. Navigiere durch das gefährlichste Nadelöhr der Weltmeere.">
+<meta property="og:type" content="website">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="canonical" href="https://strait-of-hormuz.aralel.com/de/">
+<link rel="alternate" hreflang="en" href="https://strait-of-hormuz.aralel.com/">
+<link rel="alternate" hreflang="de" href="https://strait-of-hormuz.aralel.com/de/">
+<link rel="alternate" hreflang="x-default" href="https://strait-of-hormuz.aralel.com/">
+<link rel="stylesheet" href="../style.css">
+<style>
+/* index-specific extras */
+.hero-badges { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; margin-bottom: 1.5rem; }
+.features-strip {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 1px;
+  background: var(--border);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+  margin-bottom: 4rem;
+}
+.strip-item {
+  background: var(--bg2);
+  padding: 1.5rem 1.25rem;
+  text-align: center;
+}
+.strip-item .num {
+  font-family: var(--font-mono);
+  font-size: 2rem;
+  color: var(--green);
+  text-shadow: 0 0 20px var(--green-glow);
+  display: block;
+}
+.strip-item .lbl {
+  font-size: .8rem;
+  color: var(--muted);
+  font-family: var(--font-mono);
+  letter-spacing: .07em;
+  text-transform: uppercase;
+}
+.threat-card {
+  background: var(--bg2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.25rem;
+  display: flex; gap: 1rem; align-items: flex-start;
+}
+.threat-icon {
+  width: 48px; height: 48px;
+  border-radius: 50%;
+  border: 1px solid var(--green-dim);
+  display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0;
+  font-size: 1.3rem;
+  background: #001a09;
+}
+.ships-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; }
+@media (max-width: 580px) { .ships-row { grid-template-columns: 1fr; } }
+.ship-card {
+  background: var(--bg2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.5rem;
+  position: relative;
+}
+.ship-card.featured { border-color: var(--green-dim); }
+.ship-name {
+  font-family: var(--font-mono);
+  font-size: 1rem;
+  color: var(--green);
+  margin-bottom: .25rem;
+}
+.ship-tagline { font-size: .82rem; color: var(--muted); margin-bottom: 1rem; }
+.unlock-cost {
+  font-family: var(--font-mono);
+  font-size: .78rem;
+  color: var(--amber);
+  margin-top: 1rem;
+}
+.cta-band {
+  background: var(--bg2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 3rem 2rem;
+  text-align: center;
+  margin-top: 4rem;
+  position: relative;
+  overflow: hidden;
+}
+.cta-band::before {
+  content: '';
+  position: absolute; inset: 0;
+  background: radial-gradient(ellipse 70% 70% at 50% 50%, #00ff8806, transparent);
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <a class="nav-brand" href="index.html">◈ STRAIT OF HORMUZ</a>
+  <ul class="nav-links">
+    <li><a href="index.html" class="active">Start</a></li>
+    <li><a href="how-to-play.html">Spielanleitung</a></li>
+    <li><a href="ships.html">Schiffe</a></li>
+    <li><a href="press.html">Presse</a></li>
+    <li><a href="privacy.html">Datenschutz</a></li>
+    <li><a href="support.html">Support</a></li>
+    <li class="nav-lang"><a href="../index.html" hreflang="en" lang="en">EN</a><span class="lang-on">DE</span></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<header class="hero">
+  <p class="hero-subtitle">◈ Marine-Roguelike · iPhone</p>
+  <h1>STRAIT OF<br>HORMUZ</h1>
+  <p>Ein Daumen. Endlose Meerenge. Überlebe Minen, Patrouillenboote und Drohnenschwärme auf dem Weg durch das gefährlichste Nadelöhr der Weltmeere.</p>
+
+  <div class="hero-badges">
+    <span class="badge badge-green">Kostenlos spielbar</span>
+    <span class="badge badge-amber">Altersfreigabe 9+</span>
+    <span class="badge badge-green">Ohne Anmeldung</span>
+    <span class="badge badge-green">Hochkant · Ein Daumen</span>
+  </div>
+
+  <div style="margin-bottom:2rem;">
+    <a href="https://apps.apple.com/app/id6785057111" target="_blank" class="appstore-badge" aria-label="Im App Store laden">
+      <svg width="28" height="28" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+        <path d="M14 4C9.582 4 6 7.582 6 12C6 16.418 9.582 20 14 20C18.418 20 22 16.418 22 12C22 7.582 18.418 4 14 4ZM16.5 12.866L12.5 15.196C12.191 15.374 11.75 15.16 11.75 14.33V9.67C11.75 8.84 12.191 8.626 12.5 8.804L16.5 11.134C16.809 11.312 16.809 12.688 16.5 12.866Z" fill="white"/>
+      </svg>
+      <div>
+        <div class="store-label">LADEN IM</div>
+        <div class="store-name">App Store</div>
+      </div>
+    </a>
+  </div>
+
+  <!-- Radar art -->
+  <div class="radar-art" style="max-width:220px; margin: 3rem auto 0;" aria-hidden="true">
+    <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+      <!-- grid rings -->
+      <circle cx="100" cy="100" r="90" fill="none" stroke="#00ff8818" stroke-width="1"/>
+      <circle cx="100" cy="100" r="60" fill="none" stroke="#00ff8818" stroke-width="1"/>
+      <circle cx="100" cy="100" r="30" fill="none" stroke="#00ff8818" stroke-width="1"/>
+      <!-- crosshairs -->
+      <line x1="10" y1="100" x2="190" y2="100" stroke="#00ff8820" stroke-width="1"/>
+      <line x1="100" y1="10"  x2="100" y2="190" stroke="#00ff8820" stroke-width="1"/>
+      <!-- sweep arm -->
+      <g class="sweep-arm">
+        <defs>
+          <radialGradient id="sg" cx="50%" cy="50%" r="50%">
+            <stop offset="0%"   stop-color="#00ff88" stop-opacity=".6"/>
+            <stop offset="100%" stop-color="#00ff88" stop-opacity="0"/>
+          </radialGradient>
+        </defs>
+        <path d="M100 100 L100 10 A90 90 0 0 1 190 100 Z" fill="url(#sg)" opacity=".5"/>
+        <line x1="100" y1="100" x2="100" y2="10" stroke="#00ff88" stroke-width="1.5"/>
+      </g>
+      <!-- blips -->
+      <circle class="blip-anim" cx="140" cy="60"  r="4" fill="#00ff88" filter="url(#glow)"/>
+      <circle class="blip-anim" cx="75"  cy="45"  r="3" fill="#ffb84d" filter="url(#glow)"
+              style="animation-delay:.7s"/>
+      <circle class="blip-anim" cx="160" cy="120" r="3" fill="#00ff88" filter="url(#glow)"
+              style="animation-delay:1.2s"/>
+      <!-- player dot -->
+      <circle cx="100" cy="100" r="5" fill="#00ff88"/>
+      <defs>
+        <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+          <feGaussianBlur stdDeviation="2" result="blur"/>
+          <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+        </filter>
+      </defs>
+    </svg>
+  </div>
+</header>
+
+<main class="page">
+
+  <!-- STATS STRIP -->
+  <div class="features-strip">
+    <div class="strip-item">
+      <span class="num">4</span>
+      <span class="lbl">Etappen</span>
+    </div>
+    <div class="strip-item">
+      <span class="num">3</span>
+      <span class="lbl">Schiffe zum Freischalten</span>
+    </div>
+    <div class="strip-item">
+      <span class="num">3</span>
+      <span class="lbl">Bedrohungsarten</span>
+    </div>
+    <div class="strip-item">
+      <span class="num">~5m</span>
+      <span class="lbl">Durchschnittlicher Lauf</span>
+    </div>
+  </div>
+
+  <!-- FEATURE 1 — RADAR -->
+  <div class="feature-row section">
+    <div>
+      <h4>Kernmechanik</h4>
+      <h2>Das Radar sind deine Augen</h2>
+      <p>Eine grüne Suchlinie wandert von oben nach unten und legt frei, was im Nebel liegt. Bernsteinfarbene Blips markieren anfliegende Kontakte. Sobald die Linie eine Bedrohung überstreicht, erscheint sie als grüner Schemen — Typ und Kurs sind ablesbar, bevor sie in Schussweite kommt.</p>
+      <p>Bleib der Suchlinie voraus. Reagiere früh. Überlebe länger.</p>
+      <a href="how-to-play.html" class="btn btn-outline" style="margin-top:.5rem;">Spielanleitung →</a>
+    </div>
+    <div class="radar-art" aria-hidden="true">
+      <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="100" cy="100" r="90" fill="none" stroke="#00ff8818" stroke-width="1"/>
+        <circle cx="100" cy="100" r="60" fill="none" stroke="#00ff8818" stroke-width="1"/>
+        <circle cx="100" cy="100" r="30" fill="none" stroke="#00ff8818" stroke-width="1"/>
+        <line x1="10" y1="100" x2="190" y2="100" stroke="#00ff8820" stroke-width="1"/>
+        <line x1="100" y1="10"  x2="100" y2="190" stroke="#00ff8820" stroke-width="1"/>
+        <g class="sweep-arm">
+          <path d="M100 100 L100 10 A90 90 0 0 1 190 100 Z" fill="url(#sg2)" opacity=".5"/>
+          <line x1="100" y1="100" x2="100" y2="10" stroke="#00ff88" stroke-width="1.5"/>
+          <defs>
+            <radialGradient id="sg2" cx="50%" cy="50%" r="50%">
+              <stop offset="0%"   stop-color="#00ff88" stop-opacity=".6"/>
+              <stop offset="100%" stop-color="#00ff88" stop-opacity="0"/>
+            </radialGradient>
+          </defs>
+        </g>
+        <circle class="blip-anim" cx="145" cy="55"  r="5" fill="#ffb84d"/>
+        <circle class="blip-anim" cx="70"  cy="80"  r="4" fill="#00ff88" style="animation-delay:.5s"/>
+        <circle class="blip-anim" cx="130" cy="130" r="4" fill="#ffb84d" style="animation-delay:1s"/>
+        <circle cx="100" cy="155" r="5"  fill="#00ff88"/>
+      </svg>
+    </div>
+  </div>
+
+  <!-- THREATS -->
+  <section class="section">
+    <h2>Drei Bedrohungen, die eskalieren</h2>
+    <p style="color:var(--muted); margin-bottom:1.5rem;">Jede Etappe erhöht die Spawn-Rate und verschiebt die Mischung. Die Meerenge wird mit jedem Kilometer ungemütlicher.</p>
+    <div class="grid3">
+      <div class="threat-card">
+        <div class="threat-icon">💣</div>
+        <div>
+          <h3>Seeminen</h3>
+          <p>Treiben langsam durch den Korridor. Berechenbar — aber tödlich, wenn du deine Fahrrinne nicht im Blick hast.</p>
+        </div>
+      </div>
+      <div class="threat-card">
+        <div class="threat-icon">🚤</div>
+        <div>
+          <h3>Patrouillenboote</h3>
+          <p>Schnellboote, die auf deine Position zuhalten. Verlangen eine schnelle Antwort per Lenkflugkörper.</p>
+        </div>
+      </div>
+      <div class="threat-card">
+        <div class="threat-icon">🚁</div>
+        <div>
+          <h3>Drohnenschwärme</h3>
+          <p>Drei Drohnen kreuzen versetzt. Viele Ziele, enges Zeitfenster.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SCREENSHOTS -->
+  <section class="section">
+    <h2>Aus dem Korridor</h2>
+    <p style="color:var(--muted); margin-bottom:1.5rem;">Tippe auf ein Bild, um es groß zu öffnen. Aufgenommen auf dem iPhone, hochkant, im laufenden Spiel.</p>
+    <div class="shot-strip"
+         data-label-close="Schließen"
+         data-label-prev="Vorheriger Screenshot"
+         data-label-next="Nächster Screenshot"
+         data-label-title="Screenshot-Ansicht"
+         data-label-of="von">
+      <button type="button" class="shot-thumb"
+              data-full="../assets/shot-corridor.webp"
+              data-caption="Etappe 1, bei 269 m. Der Radarring streicht über die Fahrrinne, eine Mine treibt den Korridor herunter, an Backbord brennt ein Feuer an der Küste.">
+        <img src="../assets/shot-corridor-thumb.webp" width="400" height="743" loading="lazy"
+             alt="Das Schiff im dunklen Korridor, während der bernsteinfarbene Radarring über die Fahrrinne streicht.">
+        <span class="shot-label">Radar-Suchlauf</span>
+      </button>
+      <button type="button" class="shot-thumb"
+              data-full="../assets/shot-strike.webp"
+              data-caption="Ein Lenkflugkörper ist raus und im Anflug. Rumpf voll, drei Ladungen im Magazin, weiter vorn steht eine Mine.">
+        <img src="../assets/shot-strike-thumb.webp" width="400" height="744" loading="lazy"
+             alt="Ein Lenkflugkörper steigt den Korridor hinauf auf eine treibende Mine zu.">
+        <span class="shot-label">Lenkflugkörper</span>
+      </button>
+      <button type="button" class="shot-thumb"
+              data-full="../assets/shot-airdrop.webp"
+              data-caption="Eine Versorgungskiste schwebt am Fallschirm in die Fahrrinne. Einfach hineinsteuern — grüne Kisten reparieren den Rumpf, bernsteinfarbene füllen das Magazin.">
+        <img src="../assets/shot-airdrop-thumb.webp" width="400" height="736" loading="lazy"
+             alt="Eine grüne Reparaturkiste sinkt am Fallschirm neben dem Schiff herab.">
+        <span class="shot-label">Versorgungsabwurf</span>
+      </button>
+    </div>
+  </section>
+
+  <!-- FEATURE 2 — CONTROLS -->
+  <section class="section">
+    <h2>Gebaut für einen Daumen</h2>
+    <div class="grid2">
+      <div class="card">
+        <h3>↕ Steuern</h3>
+        <p>Halte und ziehe irgendwo im unteren Bildschirmbereich. Dein Schiff zieht in Richtung deines Daumen-Versatzes — du steuerst die Richtung, nicht die exakte Position. Fühlt sich an wie ein Analogstick.</p>
+      </div>
+      <div class="card">
+        <h3>🎯 Tippen zum Feuern</h3>
+        <p>Ein Tippen schickt einen Lenkflugkörper auf die nächste Bedrohung (1 Ladung). Er verfolgt das Ziel in Echtzeit — du feuerst und steuerst weiter.</p>
+      </div>
+      <div class="card">
+        <h3>⚡ Halten für die Salve</h3>
+        <p>0,7 Sekunden halten und eine schwere Salve aus 3 Flugkörpern geht raus (2 Ladungen). Ein bernsteinfarbener Ring lädt sich unter deinem Daumen auf — das Timing spürst du, ohne aufs HUD zu schauen.</p>
+      </div>
+      <div class="card">
+        <h3>📦 Abwürfe einsammeln</h3>
+        <p>Versorgungskisten schweben am Fallschirm durch den Korridor. Steuere in grüne Kisten für Rumpfreparaturen (<strong>+HULL</strong>) oder in bernsteinfarbene, um das Magazin aufzufüllen (<strong>+AMMO</strong>).</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CHOOSE YOUR SIDE -->
+  <section class="section">
+    <h2>Wähle deine Seite</h2>
+    <p style="color:var(--muted); margin-bottom:1.5rem;">Rom oder Persien — zwei antike Reiche, eine Meerenge. Dein Schiff führt diese Standarte am Heck; jedes feindliche Boot führt die andere.</p>
+    <div class="faction-grid">
+      <div class="faction-card rome">
+        <span class="faction-flag">
+          <picture>
+            <source srcset="../assets/flag-rome.webp" type="image/webp">
+            <img src="../assets/flag-rome.png" width="800" height="563" loading="lazy"
+                 alt="Die römische Standarte: ein goldener Adler über einer Kriegsgaleere, umschlossen von einem Lorbeerkranz mit den Schriftbändern SPQR und CLASSIS, auf purpurrotem Grund.">
+          </picture>
+        </span>
+        <div class="faction-body">
+          <div class="faction-name">ROM</div>
+          <div class="faction-empire">Das Römische Reich</div>
+          <p class="faction-blazon">Ein goldener Adler über einer Kriegsgaleere, in Lorbeer gefasst, auf Purpurrot.</p>
+          <div class="faction-fleet">CLASSIS ROMANA · KAISERLICHE FLOTTE</div>
+          <div class="faction-line">ANFAHRT VON SÜDEN · FERN DER HEIMAT</div>
+        </div>
+      </div>
+      <div class="faction-card persia">
+        <span class="faction-flag">
+          <picture>
+            <source srcset="../assets/flag-persia.webp" type="image/webp">
+            <img src="../assets/flag-persia.png" width="800" height="535" loading="lazy"
+                 alt="Die persische Standarte: eine goldene Flügelgestalt über einer Flotte von Galeeren und einer Wellenbordüre, auf kaiserlichem Purpur.">
+          </picture>
+        </span>
+        <div class="faction-body">
+          <div class="faction-name">PERSIEN</div>
+          <div class="faction-empire">Das Persische Reich</div>
+          <p class="faction-blazon">Eine goldene Flügelgestalt über einer Flotte von Galeeren, auf kaiserlichem Purpur.</p>
+          <div class="faction-fleet">KÖNIGLICHE FLOTTE DES GROSSKÖNIGS</div>
+          <div class="faction-line">NÖRDLICHES UFER · HEIMISCHE GEWÄSSER</div>
+        </div>
+      </div>
+    </div>
+    <div class="notice green" style="margin-top:1.5rem;">
+      <strong>Es ändert die Flaggen und sonst nichts.</strong> Beide Seiten fahren dieselbe Meerenge gegen dieselben Minen, Boote und Drohnen — Spawn-Raten, Schaden, Bergungsgut und Wertung sind identisch. Die Seite lässt sich jederzeit im Flottenbildschirm wechseln.
+    </div>
+  </section>
+
+  <!-- SHIPS TEASER -->
+  <section class="section">
+    <h2>Drei Rümpfe. Eine Meerenge.</h2>
+    <p style="color:var(--muted); margin-bottom:1.5rem;">Jeder Lauf bringt Bergungsgut. Gib es aus und schalte schnellere, stärkere Schiffe frei.</p>
+    <div class="ships-row">
+      <div class="ship-card featured">
+        <div class="ship-name">TANKER</div>
+        <div class="ship-tagline">Langsam, zäh, verlässlich</div>
+        <div class="stat-row"><span class="stat-label">Rumpf</span><div class="stat-track"><div class="stat-fill" style="width:90%"></div></div></div>
+        <div class="stat-row"><span class="stat-label">Tempo</span><div class="stat-track"><div class="stat-fill" style="width:35%"></div></div></div>
+        <div class="stat-row"><span class="stat-label">Salve</span><div class="stat-track"><div class="stat-fill" style="width:55%"></div></div></div>
+        <div class="unlock-cost">◈ GRATIS — Startrumpf</div>
+      </div>
+      <div class="ship-card">
+        <div class="ship-name">PATROL BOAT</div>
+        <div class="ship-tagline">Schnell, zerbrechlich, wendig</div>
+        <div class="stat-row"><span class="stat-label">Rumpf</span><div class="stat-track"><div class="stat-fill" style="width:40%"></div></div></div>
+        <div class="stat-row"><span class="stat-label">Tempo</span><div class="stat-track"><div class="stat-fill" style="width:95%"></div></div></div>
+        <div class="stat-row"><span class="stat-label">Salve</span><div class="stat-track"><div class="stat-fill" style="width:60%"></div></div></div>
+        <div class="unlock-cost">◆ 600 Bergungsgut</div>
+      </div>
+      <div class="ship-card">
+        <div class="ship-name">ESCORT FRIGATE</div>
+        <div class="ship-tagline">Ausgewogenes Kriegsschiff, großes Magazin</div>
+        <div class="stat-row"><span class="stat-label">Rumpf</span><div class="stat-track"><div class="stat-fill" style="width:70%"></div></div></div>
+        <div class="stat-row"><span class="stat-label">Tempo</span><div class="stat-track"><div class="stat-fill" style="width:60%"></div></div></div>
+        <div class="stat-row"><span class="stat-label">Salve</span><div class="stat-track"><div class="stat-fill amber" style="width:100%"></div></div></div>
+        <div class="unlock-cost">◆ 1.500 Bergungsgut</div>
+      </div>
+    </div>
+    <div style="text-align:center; margin-top:1.5rem;">
+      <a href="ships.html" class="btn btn-outline">Alle Schiffsdaten →</a>
+    </div>
+  </section>
+
+  <!-- CTA BAND -->
+  <div class="cta-band">
+    <h2 style="margin-bottom:.5rem;">Lauf in die Meerenge ein</h2>
+    <p style="color:var(--muted); margin: 0 auto 1.5rem; max-width:45ch;">Gratis-Download. Keine Anmeldung. Keine In-App-Käufe. Nur du, dein Radar und der Korridor.</p>
+    <a href="https://apps.apple.com/app/id6785057111" target="_blank" class="btn btn-primary">Gratis im App Store laden</a>
+    <div style="margin-top:1.25rem; font-size:.82rem; color:var(--muted); font-family:var(--font-mono);">
+      iOS 17.0+ · nur iPhone · Hochkant
+    </div>
+  </div>
+
+</main>
+
+<footer>
+  <div class="footer-links">
+    <a href="index.html">Start</a>
+    <a href="how-to-play.html">Spielanleitung</a>
+    <a href="ships.html">Schiffe</a>
+    <a href="press.html">Pressemappe</a>
+    <a href="privacy.html">Datenschutz</a>
+    <a href="support.html">Support</a>
+    <a href="changelog.html">Änderungen</a>
+  </div>
+  <div>© 2026 Aralel · <a href="mailto:games@aralel.com">games@aralel.com</a></div>
+</footer>
+
+<script src="../gallery.js" defer></script>
+
+</body>
+</html>
