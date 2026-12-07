@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Datenschutzerklärung — Strait of Hormuz</title>
-<meta name="description" content="Datenschutzerklärung für Strait of Hormuz. Wie wir mit Ihren Daten umgehen und was Google AdMob erhebt.">
+<meta name="description" content="Datenschutzerklärung für Strait of Hormuz auf iPhone und Android.">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="canonical" href="https://strait-of-hormuz.aralel.com/de/privacy.html">
 <link rel="alternate" hreflang="en" href="https://strait-of-hormuz.aralel.com/privacy.html">
@@ -30,123 +30,105 @@
 <div class="page-header">
   <p class="eyebrow">◈ Rechtliches</p>
   <h1>Datenschutzerklärung</h1>
-  <p>Zuletzt aktualisiert: 27. Juni 2026</p>
+  <p>Zuletzt aktualisiert: 8. Dezember 2026</p>
 </div>
 
 <main class="page" style="padding-top:0; max-width:780px;">
 
   <div class="notice green">
-    <strong>Kurzfassung:</strong> Wir selbst erheben, speichern und verkaufen keinerlei personenbezogene Daten. Alle Spieldaten bleiben auf Ihrem Gerät. Der einzige fremde Code in der App ist Googles AdMob-SDK, das wie unten beschrieben begrenzte Werbedaten erheben kann.
+    <strong>Kurzfassung:</strong> Es gibt keine Konten, und Ihr Spielstand bleibt auf Ihrem Gerät. Die Apps zeigen Werbung von Google AdMob. Die iPhone-App meldet die Seitenwahl an unseren eigenen Server; die Android-App sendet Diagnose- und Nutzungsmeldungen nur mit Ihrer Erlaubnis.
   </div>
 
-  <!-- 1 -->
   <section class="section">
-    <h2>1. Wer wir sind</h2>
-    <p>Strait of Hormuz wird von <strong>Aralel</strong> („wir“, „uns“) entwickelt und veröffentlicht. Bei Fragen zu dieser Erklärung erreichen Sie uns unter <a href="mailto:games@aralel.com">games@aralel.com</a>.</p>
+    <h2>1. Verantwortlicher</h2>
+    <p><strong>Aralel GmbH</strong>, Josefstr. 66, 52080 Aachen, Deutschland („wir“) entwickelt und veröffentlicht Strait of Hormuz und ist Verantwortlicher für die hier beschriebene Verarbeitung. Kontakt: <a href="mailto:games@aralel.com">games@aralel.com</a>.</p>
   </section>
 
   <hr class="divider">
 
-  <!-- 2 -->
   <section class="section">
-    <h2>2. Welche Daten wir erheben</h2>
-    <p><strong>Wir erheben nichts.</strong> Strait of Hormuz hat keine Benutzerkonten, keine Registrierung, keine Analyse-SDKs und keinen eigenen Server. Es gibt keinen Datenweg von Ihrem Gerät zu uns.</p>
+    <h2>2. Daten auf Ihrem Gerät</h2>
+    <p>Bergungsgut, freigeschaltete und gewählte Schiffe, Bestwerte, die gewählte Seite, der Tutorial-Status und Ihre Einstellungen werden nur auf Ihrem Gerät gespeichert (iOS-<code>UserDefaults</code>, Android-App-Speicher). Es gibt keine Benutzerkonten und keine eigene Cloud-Sicherung.</p>
+  </section>
 
-    <h3 style="margin-top:1.5rem;">Daten, die nur auf Ihrem Gerät liegen</h3>
-    <p>Folgendes wird lokal über die iOS-<code>UserDefaults</code> gespeichert und verlässt Ihr Gerät nie:</p>
+  <hr class="divider">
+
+  <section class="section">
+    <h2>3. iPhone-App</h2>
+    <h3 style="margin-top:1.5rem;">Werbung (Google AdMob)</h3>
+    <p>Die App zeigt ein Banner und zwischen manchen Läufen eine Vollbildanzeige des Google Mobile Ads SDK (Google Ireland Ltd.). Je nach Ihrer Entscheidung bei der App-Tracking-Transparenz kann Google verarbeiten:</p>
     <table>
-      <thead><tr><th>Daten</th><th>Wozu</th></tr></thead>
+      <thead><tr><th>Daten</th><th>Zweck</th></tr></thead>
       <tbody>
-        <tr><td>Stand des Bergungsguts</td><td>Meta-Fortschritt — Schiffe freischalten</td></tr>
-        <tr><td>Freigeschaltete Schiffe</td><td>Freischaltstand über Sitzungen hinweg</td></tr>
-        <tr><td>Gewählter Rumpf</td><td>Merkt sich das zuletzt genutzte Schiff</td></tr>
-        <tr><td>Bestwert und Bestdistanz</td><td>Anzeige der persönlichen Bestleistung</td></tr>
-        <tr><td>Merker „Einführung gesehen“</td><td>Tutorial nach dem ersten Start überspringen</td></tr>
+        <tr><td>IP-Adresse und daraus abgeleiteter ungefährer Standort</td><td>Ausspielung und Ausrichtung von Werbung, Betrugsabwehr</td></tr>
+        <tr><td>App-Starts und Interaktionen</td><td>Werbemessung</td></tr>
+        <tr><td>Diagnosedaten</td><td>Stabilität</td></tr>
+        <tr><td>Werbe-ID (IDFA), nur wenn Sie Tracking erlauben</td><td>Personalisierte Werbung</td></tr>
       </tbody>
     </table>
-    <p>Diese Daten werden nirgendwohin übertragen. Mit dem Löschen der App verschwinden sie vollständig.</p>
+    <p>Vor Ihrer Antwort auf die Tracking-Abfrage wird keine Anzeige angefordert. Ändern können Sie Ihre Antwort unter <code>Einstellungen → Datenschutz &amp; Sicherheit → Tracking</code>.</p>
+    <h3 style="margin-top:1.5rem;">Nachricht zur Seitenwahl</h3>
+    <p>Wenn der Flottenbildschirm angezeigt wird, sendet die App eine kurze Nachricht an unseren eigenen Server relay.codehospital.com mit der gewählten Seite (Rom oder Persien) und dem Gerätenamen, den iOS an Apps weitergibt (in der Regel nur „iPhone“). Wie bei jeder Internetanfrage erhält der Server auch Ihre IP-Adresse. Wir nutzen das, um zu sehen, wie das Spiel gespielt wird. Rechtsgrundlage: unser berechtigtes Interesse, die Nutzung des Spiels zu verstehen (Art. 6 Abs. 1 lit. f DSGVO). Sie können per E-Mail widersprechen.</p>
   </section>
 
   <hr class="divider">
 
-  <!-- 3 -->
   <section class="section">
-    <h2>3. Google AdMob (Werbung von Dritten)</h2>
-    <p>Die App zeigt Bannerwerbung, ausgeliefert durch das <strong>Google Mobile Ads SDK (AdMob)</strong>. AdMob wird von Google LLC bereitgestellt. Die Werbung hält das Spiel kostenlos.</p>
-
-    <h3 style="margin-top:1.25rem;">Was AdMob erheben kann</h3>
-    <p>Nach Googles eigenen Angaben kann das AdMob-SDK je nach Ihrer Entscheidung bei der App-Tracking-Transparenz (ATT) folgende Datenkategorien erheben:</p>
-
-    <table>
-      <thead><tr><th>Datenart</th><th>Zweck</th><th>Mit Ihnen verknüpft?</th></tr></thead>
-      <tbody>
-        <tr><td>Ungefährer Standort (über IP)</td><td>Werbeausrichtung</td><td>Nein</td></tr>
-        <tr><td>Nutzungsdaten (App-Start, Interaktionen)</td><td>Analyse / Werbung</td><td>Nein</td></tr>
-        <tr><td>Diagnose (Absturzdaten)</td><td>Stabilität</td><td>Nein</td></tr>
-        <tr><td>Gerätekennungen (eingeschränkter Modus)</td><td>Werbezuordnung über SKAdNetwork</td><td>Nein</td></tr>
-        <tr><td>Gerätekennungen (IDFA — nur bei ATT-Zustimmung)</td><td>Personalisierte Werbung / Tracking</td><td>Ja (bei ATT-Zustimmung)</td></tr>
-      </tbody>
-    </table>
-
-    <div class="notice">
-      Beim ersten Start zeigt iOS die Abfrage zur <strong>App-Tracking-Transparenz</strong>. Wählen Sie <em>App bitten, nicht zu tracken</em>, arbeitet AdMob im eingeschränkten Modus (nur SKAdNetwork-Zuordnung — kein IDFA, kein App-übergreifendes Tracking). Stimmen Sie zu, kann AdMob personalisierte Werbung über die Werbekennung Ihres Geräts ausspielen. Ändern lässt sich das jederzeit unter <code>Einstellungen → Datenschutz &amp; Sicherheit → Tracking</code>.
-    </div>
-
-    <p>Worüber Google darüber hinaus Daten erhebt und wie es sie verwendet, liegt außerhalb unserer Kontrolle. Alle Einzelheiten stehen in Googles Datenschutzerklärung: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a>.</p>
+    <h2>4. Android-App</h2>
+    <h3 style="margin-top:1.5rem;">Nur wenn Sie die Datenerfassung erlauben</h3>
+    <p>Beim ersten Start fragt die App, ob Sie die Datenerfassung erlauben. Nichts aus diesem Unterabschnitt wird gesendet, solange Sie nicht <em>Erlauben</em> wählen; ändern können Sie das jederzeit in den Einstellungen.</p>
+    <ul style="padding-left:1.25rem;">
+      <li><strong>Absturzberichte</strong> an unseren eigenen Fehlerberichts-Server (sink.aralel.com, mit dem Sentry-SDK): Gerätemodell, Android- und App-Version, aufgetretener Fehler.</li>
+      <li><strong>Google Firebase Crashlytics und Performance Monitoring</strong> (Google Ireland Ltd.), in App-Versionen, die diese enthalten: Absturz- und Leistungsdaten derselben technischen Art.</li>
+      <li><strong>Nachrichten zu App-Start und Seitenwahl</strong> an unseren eigenen Server relay.codehospital.com: App-Name und -Version, Store, Gerätemarke und -modell, Android-Version und die gewählte Seite. Kein Name, Konto oder Werbekennzeichen.</li>
+    </ul>
+    <p>Rechtsgrundlage: Ihre Einwilligung (Art. 6 Abs. 1 lit. a DSGVO).</p>
+    <h3 style="margin-top:1.5rem;">Werbung (Google AdMob)</h3>
+    <p>Die App zeigt Banner- und Vollbildanzeigen sowie ein freiwilliges Belohnungsvideo. Google kann Ihre Werbe-ID, den aus der IP-Adresse abgeleiteten ungefähren Standort, App-Interaktionen und Diagnosedaten verarbeiten, um Anzeigen auszuspielen, zu messen und zu schützen. Bei Google Play werden Nutzer im EWR und im Vereinigten Königreich über Googles Einwilligungsdialog gefragt; erneut öffnen können Sie ihn unter Einstellungen → Werbe-Datenschutzoptionen. In anderen Store-Versionen ist die Werbung nicht personalisiert, solange Sie die Datenerfassung nicht erlauben. Ihre Werbe-ID können Sie in den Android-Einstellungen zurücksetzen oder löschen. Rechtsgrundlage: Ihre Einwilligung (Art. 6 Abs. 1 lit. a DSGVO) und für nicht personalisierte Werbung unser berechtigtes Interesse an der Finanzierung der App (Art. 6 Abs. 1 lit. f DSGVO).</p>
+    <h3 style="margin-top:1.5rem;">Update-Prüfung und Play Games</h3>
+    <p>Beim Öffnen kann die App den Store, aus dem sie stammt (Google Play oder Samsung Galaxy Store), nach einem Update fragen. Wenn Sie Google Play Games nutzen, speichert Google Ihre Punktzahlen und Erfolge in Ihrem Play-Games-Profil.</p>
   </section>
 
   <hr class="divider">
 
-  <!-- 4 -->
   <section class="section">
-    <h2>4. Datenschutz für Kinder</h2>
-    <p>Strait of Hormuz ist im App Store mit <strong>9+</strong> eingestuft (seltene, milde Comic-Gewalt). Die App richtet sich nicht an Kinder unter 13 Jahren. Wir erheben wissentlich keine personenbezogenen Daten von Kindern. Googles AdMob-SDK nutzt die iOS-Altersfreigabe, um altersgerechte Werbung auszuspielen.</p>
+    <h2>5. Diese Website</h2>
+    <p>Diese Website setzt keine Cookies und enthält keine Analysedienste. Sie wird über GitHub Pages (GitHub, Inc.) bereitgestellt; GitHub verarbeitet Ihre IP-Adresse in Serverprotokollen, um die Seite auszuliefern und zu schützen (Art. 6 Abs. 1 lit. f DSGVO). Wenn Sie uns schreiben, verwenden wir Ihre Nachricht zur Beantwortung.</p>
   </section>
 
   <hr class="divider">
 
-  <!-- 5 -->
   <section class="section">
-    <h2>5. Speicherdauer &amp; Löschung</h2>
-    <p>Alle Spieldaten liegen auf Ihrem Gerät. Zum Löschen entfernen Sie einfach die App von Ihrem iPhone. Es gibt kein Konto, das gelöscht, und keine Serverdaten, deren Entfernung beantragt werden müsste.</p>
-    <p>Für die von Google AdMob erhobenen Daten nutzen Sie Googles Datenschutzeinstellungen unter <a href="https://myaccount.google.com/data-and-privacy" target="_blank" rel="noopener">myaccount.google.com/data-and-privacy</a>.</p>
+    <h2>6. Empfänger und Übermittlung in Drittländer</h2>
+    <p>Google und GitHub können Daten in den USA und anderen Ländern außerhalb der EU verarbeiten, gestützt auf das EU-US Data Privacy Framework oder Standardvertragsklauseln. Siehe <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a> und <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">die Datenschutzerklärung von GitHub</a>. Wir verkaufen keine personenbezogenen Daten.</p>
   </section>
 
   <hr class="divider">
 
-  <!-- 6 -->
   <section class="section">
-    <h2>6. Ihre Rechte</h2>
-    <p>Je nach Rechtsraum stehen Ihnen Rechte an Ihren personenbezogenen Daten zu, etwa auf Auskunft, Berichtigung, Löschung und Widerspruch gegen die Verarbeitung. Da wir selbst keine personenbezogenen Daten erheben, betrifft die Ausübung dieser Rechte vor allem die Daten bei Google. Wenden Sie sich an Google oder passen Sie die Datenschutzeinstellungen Ihres Geräts an.</p>
-    <p>Wenn Sie meinen, dass uns ein Fehler unterlaufen ist, oder Fragen haben, schreiben Sie an <a href="mailto:games@aralel.com">games@aralel.com</a>.</p>
+    <h2>7. Speicherdauer &amp; Löschung</h2>
+    <p>Mit dem Löschen der App werden die Daten auf Ihrem Gerät entfernt. Absturzberichte und Relay-Nachrichten bewahren wir nur so lange auf, wie es für die genannten Zwecke nötig ist. Für eine Löschung schreiben Sie an <a href="mailto:games@aralel.com">games@aralel.com</a>.</p>
   </section>
 
   <hr class="divider">
 
-  <!-- 7 -->
   <section class="section">
-    <h2>7. Fremde Links &amp; SDKs</h2>
-    <p>Die App enthält keine Links auf externe Websites und außer dem Google Mobile Ads SDK (Apache-2.0-Lizenz) keine fremden SDKs. Social-Media-SDKs, Analysedienste oder Tracking-Bibliotheken sind nicht enthalten.</p>
+    <h2>8. Kinder</h2>
+    <p>Das Spiel richtet sich nicht an Kinder unter 13 Jahren, und wir erheben von ihnen nicht wissentlich personenbezogene Daten.</p>
   </section>
 
   <hr class="divider">
 
-  <!-- 8 -->
   <section class="section">
-    <h2>8. Änderungen dieser Erklärung</h2>
-    <p>Wir können diese Erklärung von Zeit zu Zeit anpassen. Wesentliche Änderungen erkennen Sie am aktualisierten Datum „Zuletzt aktualisiert“ oben auf dieser Seite. Wer die App nach einer Änderung weiter nutzt, akzeptiert die überarbeitete Fassung.</p>
+    <h2>9. Ihre Rechte</h2>
+    <p>Nach der DSGVO haben Sie das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung, Datenübertragbarkeit und Widerspruch (Art. 15–21) sowie darauf, eine Einwilligung jederzeit mit Wirkung für die Zukunft zu widerrufen. Kontakt: <a href="mailto:games@aralel.com">games@aralel.com</a>. Sie können sich auch bei einer Aufsichtsbehörde beschweren, etwa bei der Landesbeauftragten für Datenschutz und Informationsfreiheit Nordrhein-Westfalen (LDI NRW).</p>
   </section>
 
   <hr class="divider">
 
-  <!-- 9 -->
   <section class="section">
-    <h2>9. Kontakt</h2>
-    <p>Fragen oder Bedenken zu dieser Datenschutzerklärung?</p>
-    <p>
-      <strong>Aralel</strong><br>
-      <a href="mailto:games@aralel.com">games@aralel.com</a>
-    </p>
+    <h2>10. Änderungen</h2>
+    <p>Wir können diese Erklärung anpassen, wenn sich die App oder die Rechtslage ändert. Das Datum oben zeigt den aktuellen Stand.</p>
   </section>
 
 </main>
@@ -158,10 +140,12 @@
     <a href="ships.html">Schiffe</a>
     <a href="press.html">Pressemappe</a>
     <a href="privacy.html">Datenschutz</a>
+    <a href="terms.html">Nutzungsbedingungen</a>
+    <a href="impressum.html">Impressum</a>
     <a href="support.html">Support</a>
     <a href="changelog.html">Änderungen</a>
   </div>
-  <div>© 2026 Aralel · <a href="mailto:games@aralel.com">games@aralel.com</a></div>
+  <div>© 2026 Aralel GmbH · <a href="mailto:games@aralel.com">games@aralel.com</a></div>
 </footer>
 
 </body>
