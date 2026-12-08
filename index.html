@@ -4,103 +4,22 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Strait of Hormuz — Naval Combat Roguelike</title>
-<meta name="description" content="One thumb. Endless strait. Survive mines, patrol boats, and drone swarms in this portrait naval survival roguelike for iPhone.">
+<meta name="description" content="One thumb. Endless strait. Survive mines, patrol boats and drone swarms in this portrait naval roguelike. Free on the App Store and Google Play.">
 <meta property="og:title" content="Strait of Hormuz — Naval Combat Roguelike">
-<meta property="og:description" content="One thumb. Endless strait. Navigate the world's most dangerous maritime chokepoint.">
+<meta property="og:description" content="One thumb. Endless strait. Free on iPhone and Android.">
 <meta property="og:type" content="website">
+<meta property="og:url" content="https://strait-of-hormuz.aralel.com/">
+<meta property="og:image" content="https://strait-of-hormuz.aralel.com/assets/store/en/feature-graphic.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="apple-itunes-app" content="app-id=6785057111">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/app-icon.png">
 <link rel="canonical" href="https://strait-of-hormuz.aralel.com/">
 <link rel="alternate" hreflang="en" href="https://strait-of-hormuz.aralel.com/">
 <link rel="alternate" hreflang="de" href="https://strait-of-hormuz.aralel.com/de/">
 <link rel="alternate" hreflang="x-default" href="https://strait-of-hormuz.aralel.com/">
+<link rel="preload" as="image" href="assets/store/en/1_fire.webp" fetchpriority="high">
 <link rel="stylesheet" href="style.css">
-<style>
-/* index-specific extras */
-.hero-badges { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; margin-bottom: 1.5rem; }
-.features-strip {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
-  gap: 1px;
-  background: var(--border);
-  border: 1px solid var(--border);
-  border-radius: var(--radius);
-  overflow: hidden;
-  margin-bottom: 4rem;
-}
-.strip-item {
-  background: var(--bg2);
-  padding: 1.5rem 1.25rem;
-  text-align: center;
-}
-.strip-item .num {
-  font-family: var(--font-mono);
-  font-size: 2rem;
-  color: var(--green);
-  text-shadow: 0 0 20px var(--green-glow);
-  display: block;
-}
-.strip-item .lbl {
-  font-size: .8rem;
-  color: var(--muted);
-  font-family: var(--font-mono);
-  letter-spacing: .07em;
-  text-transform: uppercase;
-}
-.threat-card {
-  background: var(--bg2);
-  border: 1px solid var(--border);
-  border-radius: var(--radius);
-  padding: 1.25rem;
-  display: flex; gap: 1rem; align-items: flex-start;
-}
-.threat-icon {
-  width: 48px; height: 48px;
-  border-radius: 50%;
-  border: 1px solid var(--green-dim);
-  display: flex; align-items: center; justify-content: center;
-  flex-shrink: 0;
-  font-size: 1.3rem;
-  background: #001a09;
-}
-.ships-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; }
-@media (max-width: 580px) { .ships-row { grid-template-columns: 1fr; } }
-.ship-card {
-  background: var(--bg2);
-  border: 1px solid var(--border);
-  border-radius: var(--radius);
-  padding: 1.5rem;
-  position: relative;
-}
-.ship-card.featured { border-color: var(--green-dim); }
-.ship-name {
-  font-family: var(--font-mono);
-  font-size: 1rem;
-  color: var(--green);
-  margin-bottom: .25rem;
-}
-.ship-tagline { font-size: .82rem; color: var(--muted); margin-bottom: 1rem; }
-.unlock-cost {
-  font-family: var(--font-mono);
-  font-size: .78rem;
-  color: var(--amber);
-  margin-top: 1rem;
-}
-.cta-band {
-  background: var(--bg2);
-  border: 1px solid var(--border);
-  border-radius: var(--radius);
-  padding: 3rem 2rem;
-  text-align: center;
-  margin-top: 4rem;
-  position: relative;
-  overflow: hidden;
-}
-.cta-band::before {
-  content: '';
-  position: absolute; inset: 0;
-  background: radial-gradient(ellipse 70% 70% at 50% 50%, #00ff8806, transparent);
-}
-</style>
 </head>
 <body>
 
@@ -118,215 +37,139 @@
 </nav>
 
 <!-- HERO -->
-<header class="hero">
-  <p class="hero-subtitle">◈ Naval Combat Roguelike · iPhone</p>
-  <h1>STRAIT OF<br>HORMUZ</h1>
-  <p>One thumb. Endless strait. Survive mines, patrol boats, and drone swarms as you navigate the world's most dangerous maritime chokepoint.</p>
-
-  <div class="hero-badges">
-    <span class="badge badge-green">Free to Play</span>
-    <span class="badge badge-amber">9+ Age Rating</span>
-    <span class="badge badge-green">No Sign-In Required</span>
-    <span class="badge badge-green">Portrait · One Thumb</span>
-  </div>
-
-  <div style="margin-bottom:2rem;">
-    <a href="https://apps.apple.com/app/id6785057111" target="_blank" class="appstore-badge" aria-label="Download on the App Store">
-      <svg width="28" height="28" viewBox="0 0 28 28" fill="none" aria-hidden="true">
-        <path d="M14 4C9.582 4 6 7.582 6 12C6 16.418 9.582 20 14 20C18.418 20 22 16.418 22 12C22 7.582 18.418 4 14 4ZM16.5 12.866L12.5 15.196C12.191 15.374 11.75 15.16 11.75 14.33V9.67C11.75 8.84 12.191 8.626 12.5 8.804L16.5 11.134C16.809 11.312 16.809 12.688 16.5 12.866Z" fill="white"/>
-      </svg>
-      <div>
-        <div class="store-label">DOWNLOAD ON THE</div>
-        <div class="store-name">App Store</div>
+<header class="home-hero">
+  <div class="home-hero-inner">
+    <div>
+      <div class="hero-id">
+        <img src="assets/app-icon.webp" width="72" height="72" alt="Strait of Hormuz app icon">
+        <span class="eyebrow">Naval Combat Roguelike</span>
       </div>
-    </a>
-  </div>
+      <h1>STRAIT OF<br>HORMUZ</h1>
+      <p class="lede">One thumb. One strait. Drag to steer, tap to fire, hold for a salvo — and outlast mines, patrol boats and drone swarms for as long as your hull holds.</p>
 
-  <!-- Radar art -->
-  <div class="radar-art" style="max-width:220px; margin: 3rem auto 0;" aria-hidden="true">
-    <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
-      <!-- grid rings -->
-      <circle cx="100" cy="100" r="90" fill="none" stroke="#00ff8818" stroke-width="1"/>
-      <circle cx="100" cy="100" r="60" fill="none" stroke="#00ff8818" stroke-width="1"/>
-      <circle cx="100" cy="100" r="30" fill="none" stroke="#00ff8818" stroke-width="1"/>
-      <!-- crosshairs -->
-      <line x1="10" y1="100" x2="190" y2="100" stroke="#00ff8820" stroke-width="1"/>
-      <line x1="100" y1="10"  x2="100" y2="190" stroke="#00ff8820" stroke-width="1"/>
-      <!-- sweep arm -->
-      <g class="sweep-arm">
-        <defs>
-          <radialGradient id="sg" cx="50%" cy="50%" r="50%">
-            <stop offset="0%"   stop-color="#00ff88" stop-opacity=".6"/>
-            <stop offset="100%" stop-color="#00ff88" stop-opacity="0"/>
-          </radialGradient>
-        </defs>
-        <path d="M100 100 L100 10 A90 90 0 0 1 190 100 Z" fill="url(#sg)" opacity=".5"/>
-        <line x1="100" y1="100" x2="100" y2="10" stroke="#00ff88" stroke-width="1.5"/>
-      </g>
-      <!-- blips -->
-      <circle class="blip-anim" cx="140" cy="60"  r="4" fill="#00ff88" filter="url(#glow)"/>
-      <circle class="blip-anim" cx="75"  cy="45"  r="3" fill="#ffb84d" filter="url(#glow)"
-              style="animation-delay:.7s"/>
-      <circle class="blip-anim" cx="160" cy="120" r="3" fill="#00ff88" filter="url(#glow)"
-              style="animation-delay:1.2s"/>
-      <!-- player dot -->
-      <circle cx="100" cy="100" r="5" fill="#00ff88"/>
-      <defs>
-        <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
-          <feGaussianBlur stdDeviation="2" result="blur"/>
-          <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
-        </filter>
-      </defs>
-    </svg>
+      <div class="store-badges">
+        <a href="https://apps.apple.com/app/id6785057111" target="_blank" rel="noopener">
+          <img src="assets/badges/app-store-en.svg" width="156" height="52" alt="Download on the App Store">
+        </a>
+        <a href="https://play.google.com/store/apps/details?id=com.aralel.straitofhormuz" target="_blank" rel="noopener">
+          <img src="assets/badges/google-play-en.png" width="175" height="52" alt="Get it on Google Play">
+        </a>
+      </div>
+      <p class="hero-meta"><span>Free to play</span><span>No sign-in</span><span>iPhone &amp; Android</span></p>
+    </div>
+
+    <div class="hero-shots" aria-hidden="true">
+      <img class="s-back-l" src="assets/store/en/2_radar-thumb.webp" width="480" height="853" alt="">
+      <img class="s-back-r" src="assets/store/en/4_faction-thumb.webp" width="480" height="853" alt="">
+      <img class="s-front" src="assets/store/en/1_fire.webp" width="1080" height="1920" alt="" fetchpriority="high">
+    </div>
   </div>
 </header>
 
-<main class="page">
+<main class="home-page">
 
-  <!-- STATS STRIP -->
-  <div class="features-strip">
-    <div class="strip-item">
-      <span class="num">4</span>
-      <span class="lbl">Legs</span>
-    </div>
-    <div class="strip-item">
-      <span class="num">5</span>
-      <span class="lbl">Unlockable Ships</span>
-    </div>
-    <div class="strip-item">
-      <span class="num">3</span>
-      <span class="lbl">Threat Types</span>
-    </div>
-    <div class="strip-item">
-      <span class="num">~5m</span>
-      <span class="lbl">Average Run</span>
-    </div>
+  <div class="stats-strip">
+    <div><span class="num">6</span><span class="lbl">Hulls to unlock</span></div>
+    <div><span class="num">3</span><span class="lbl">Threat types</span></div>
+    <div><span class="num">2</span><span class="lbl">Empires</span></div>
+    <div><span class="num">~5m</span><span class="lbl">Average run</span></div>
   </div>
 
-  <!-- FEATURE 1 — RADAR -->
-  <div class="feature-row section">
-    <div>
-      <h4>Core Mechanic</h4>
-      <h2>Your Radar Is Your Eyes</h2>
-      <p>A descending green sweep line reveals threats hidden in the fog. Amber blips mark incoming contacts. As the sweep crosses a threat it ghost-reveals as a green silhouette — you can read its heading and type before it enters firing range.</p>
-      <p>Stay ahead of the sweep. React early. Survive longer.</p>
-      <a href="how-to-play.html" class="btn btn-outline" style="margin-top:.5rem;">How to Play →</a>
+  <!-- SCREENSHOT REEL -->
+  <section>
+    <div class="section-head">
+      <h4>Screenshots</h4>
+      <h2>From the Corridor</h2>
+      <p>The same screens you'll find in the stores. Tap any frame to open it full size.</p>
     </div>
-    <div class="radar-art" aria-hidden="true">
-      <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
-        <circle cx="100" cy="100" r="90" fill="none" stroke="#00ff8818" stroke-width="1"/>
-        <circle cx="100" cy="100" r="60" fill="none" stroke="#00ff8818" stroke-width="1"/>
-        <circle cx="100" cy="100" r="30" fill="none" stroke="#00ff8818" stroke-width="1"/>
-        <line x1="10" y1="100" x2="190" y2="100" stroke="#00ff8820" stroke-width="1"/>
-        <line x1="100" y1="10"  x2="100" y2="190" stroke="#00ff8820" stroke-width="1"/>
-        <g class="sweep-arm">
-          <path d="M100 100 L100 10 A90 90 0 0 1 190 100 Z" fill="url(#sg2)" opacity=".5"/>
-          <line x1="100" y1="100" x2="100" y2="10" stroke="#00ff88" stroke-width="1.5"/>
-          <defs>
-            <radialGradient id="sg2" cx="50%" cy="50%" r="50%">
-              <stop offset="0%"   stop-color="#00ff88" stop-opacity=".6"/>
-              <stop offset="100%" stop-color="#00ff88" stop-opacity="0"/>
-            </radialGradient>
-          </defs>
-        </g>
-        <circle class="blip-anim" cx="145" cy="55"  r="5" fill="#ffb84d"/>
-        <circle class="blip-anim" cx="70"  cy="80"  r="4" fill="#00ff88" style="animation-delay:.5s"/>
-        <circle class="blip-anim" cx="130" cy="130" r="4" fill="#ffb84d" style="animation-delay:1s"/>
-        <circle cx="100" cy="155" r="5"  fill="#00ff88"/>
-      </svg>
-    </div>
-  </div>
-
-  <!-- THREATS -->
-  <section class="section">
-    <h2>Three Escalating Threats</h2>
-    <p style="color:var(--muted); margin-bottom:1.5rem;">Every leg raises the spawn rate and shifts the threat mix. The strait gets worse.</p>
-    <div class="grid3">
-      <div class="threat-card">
-        <div class="threat-icon">💣</div>
-        <div>
-          <h3>Sea Mines</h3>
-          <p>Drift slowly down the corridor. Predictable but deadly if you're not watching your lane.</p>
-        </div>
-      </div>
-      <div class="threat-card">
-        <div class="threat-icon">🚤</div>
-        <div>
-          <h3>Patrol Boats</h3>
-          <p>Fast-attack craft that home in on your position. Require quick missile responses.</p>
-        </div>
-      </div>
-      <div class="threat-card">
-        <div class="threat-icon">🚁</div>
-        <div>
-          <h3>Drone Swarms</h3>
-          <p>Three drones cross in staggered formation. High target count, tight timing.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- SCREENSHOTS -->
-  <section class="section">
-    <h2>From the Corridor</h2>
-    <p style="color:var(--muted); margin-bottom:1.5rem;">Tap a frame to open it full size. Captured on iPhone, portrait, in a live run.</p>
-    <div class="shot-strip"
+    <div class="shot-strip store-reel"
          data-label-close="Close"
          data-label-prev="Previous screenshot"
          data-label-next="Next screenshot"
          data-label-title="Screenshot viewer"
          data-label-of="of">
-      <button type="button" class="shot-thumb"
-              data-full="assets/shot-corridor.webp"
-              data-caption="Leg 1, 269 m in. The radar ring sweeps the lane while a mine drifts down the corridor and a shore fire burns off the port beam.">
-        <img src="assets/shot-corridor-thumb.webp" width="400" height="743" loading="lazy"
-             alt="The vessel running the dark corridor as the amber radar ring sweeps across the lane.">
-        <span class="shot-label">Radar Sweep</span>
+      <button type="button" class="shot-thumb" data-full="assets/store/en/1_fire.webp"
+              data-caption="One thumb, one strait. Drag to steer, tap to fire, hold for a salvo.">
+        <img src="assets/store/en/1_fire-thumb.webp" width="480" height="853" loading="lazy" alt="One thumb. One strait. The vessel running the corridor as an airdrop falls.">
       </button>
-      <button type="button" class="shot-thumb"
-              data-full="assets/shot-strike.webp"
-              data-caption="A strike missile away and tracking. Full hull, three charges in the magazine, a mine holding station up the lane.">
-        <img src="assets/shot-strike-thumb.webp" width="400" height="744" loading="lazy"
-             alt="A strike missile climbing the corridor toward a drifting mine.">
-        <span class="shot-label">Strike Missile</span>
+      <button type="button" class="shot-thumb" data-full="assets/store/en/2_radar.webp"
+              data-caption="Threats hide in the fog until the radar sweep finds them.">
+        <img src="assets/store/en/2_radar-thumb.webp" width="480" height="853" loading="lazy" alt="Trust your radar. A sweep line reveals a patrol boat in the fog.">
       </button>
-      <button type="button" class="shot-thumb"
-              data-full="assets/shot-airdrop.webp"
-              data-caption="A supply crate parachutes into the lane. Steer into it — green crates repair the hull, amber crates refill the magazine.">
-        <img src="assets/shot-airdrop-thumb.webp" width="400" height="736" loading="lazy"
-             alt="A green repair crate descending under a parachute beside the vessel.">
-        <span class="shot-label">Airdrop</span>
+      <button type="button" class="shot-thumb" data-full="assets/store/en/3_threats.webp"
+              data-caption="Mines, patrol boats and drone swarms — grab airdrops to stay afloat.">
+        <img src="assets/store/en/3_threats-thumb.webp" width="480" height="853" loading="lazy" alt="Outlast every threat. A patrol boat closes in while a repair crate drops.">
+      </button>
+      <button type="button" class="shot-thumb" data-full="assets/store/en/4_faction.webp"
+              data-caption="Sail for Rome or Persia — same strait, same odds.">
+        <img src="assets/store/en/4_faction-thumb.webp" width="480" height="853" loading="lazy" alt="Choose your side. The Persian and Roman standards on the faction screen.">
+      </button>
+      <button type="button" class="shot-thumb" data-full="assets/store/en/5_know_threats.webp"
+              data-caption="Every threat moves its own way: drifting mines, hunting patrol boats, crossing drone columns.">
+        <img src="assets/store/en/5_know_threats-thumb.webp" width="480" height="853" loading="lazy" alt="Know your enemy. The three threat types and the hull damage each one deals.">
+      </button>
+      <button type="button" class="shot-thumb" data-full="assets/store/en/6_fleet.webp"
+              data-caption="Bank salvage every run and unlock six hulls.">
+        <img src="assets/store/en/6_fleet-thumb.webp" width="480" height="853" loading="lazy" alt="Build your fleet. The tanker on the fleet screen with its stats.">
+      </button>
+      <button type="button" class="shot-thumb" data-full="assets/store/en/7_game_over.webp"
+              data-caption="Permadeath runs of a few minutes — beat your best.">
+        <img src="assets/store/en/7_game_over-thumb.webp" width="480" height="853" loading="lazy" alt="Every run counts. The vessel-lost screen with distance, score and salvage earned.">
       </button>
     </div>
+    <p class="reel-hint">◀ Scroll for more ▶</p>
   </section>
 
-  <!-- FEATURE 2 — CONTROLS -->
-  <section class="section">
-    <h2>Built for One Thumb</h2>
-    <div class="grid2">
-      <div class="card">
-        <h3>↕ Steer</h3>
-        <p>Hold and drag anywhere in the lower screen. Your vessel eases toward your thumb offset — you control direction, not exact position. Natural virtual-analog feel.</p>
-      </div>
-      <div class="card">
-        <h3>🎯 Tap to Fire</h3>
-        <p>Single tap launches one strike missile at the nearest threat (1 charge). The missile tracks in real time — just fire and steer.</p>
-      </div>
-      <div class="card">
-        <h3>⚡ Hold for Salvo</h3>
-        <p>Hold 0.7 seconds to unleash a heavy 3-missile salvo (2 charges). An amber ring charges at your thumb so you can feel the timing without looking at the HUD.</p>
-      </div>
-      <div class="card">
-        <h3>📦 Grab Airdrops</h3>
-        <p>Parachuted supply crates drift down the corridor. Steer into green crates for hull repairs (<strong>+HULL</strong>) or amber crates to refill your magazine (<strong>+AMMO</strong>).</p>
-      </div>
+  <!-- CONTROLS -->
+  <section class="feature-block">
+    <div class="fb-copy">
+      <h4>Controls</h4>
+      <h2>Built for One Thumb</h2>
+      <p>Portrait, one-handed, no virtual buttons. Everything happens where your thumb already is.</p>
+      <ul class="fb-list">
+        <li><span class="k">Drag</span><p>Hold anywhere in the lower screen and the vessel eases toward your thumb — you steer direction, not exact position.</p></li>
+        <li><span class="k">Tap</span><p>Launches one strike missile at the nearest threat. It tracks on its own: fire and keep steering.</p></li>
+        <li><span class="k">Hold 0.7 s</span><p>An amber ring charges under your thumb, then a <strong>3-missile salvo</strong> leaves the deck.</p></li>
+        <li><span class="k">Airdrops</span><p>Steer into green crates for <strong>+HULL</strong>, amber crates for <strong>+AMMO</strong>.</p></li>
+      </ul>
     </div>
+    <div class="fb-shot"><img src="assets/store/en/1_fire-thumb.webp" width="480" height="853" loading="lazy" alt="Gameplay: the vessel steering up the corridor toward a parachuted crate."></div>
+  </section>
+
+  <!-- RADAR -->
+  <section class="feature-block flip">
+    <div class="fb-copy">
+      <h4>Core Mechanic</h4>
+      <h2>Trust Your Radar</h2>
+      <p>The strait is dark. A green sweep line runs down the corridor and, as it crosses a contact, ghost-reveals it as a silhouette — type and heading, before it's in range.</p>
+      <p>Amber blips mark what's coming. Read the sweep, react early, survive longer.</p>
+      <a href="how-to-play.html" class="btn btn-outline">How to Play →</a>
+    </div>
+    <div class="fb-shot"><img src="assets/store/en/2_radar-thumb.webp" width="480" height="853" loading="lazy" alt="The radar sweep revealing a patrol boat in the fog."></div>
+  </section>
+
+  <!-- THREATS -->
+  <section class="feature-block">
+    <div class="fb-copy">
+      <h4>Threats</h4>
+      <h2>Know Your Enemy</h2>
+      <p>Every leg raises the spawn rate and shifts the mix. The strait only gets worse.</p>
+      <ul class="fb-list">
+        <li><span class="k">Drifting mine</span><p>Drifts and sways across the lane. Slow, predictable — and the hardest hit in the game.</p></li>
+        <li><span class="k">Patrol boat</span><p>Fast and fragile, and it turns to hunt you down.</p></li>
+        <li><span class="k">Drone swarm</span><p>Crosses the lane in columns with no warning. Many targets, tight timing.</p></li>
+      </ul>
+    </div>
+    <div class="fb-shot"><img src="assets/store/en/5_know_threats-thumb.webp" width="480" height="853" loading="lazy" alt="The threat briefing: drifting mine, patrol boat and drone swarm."></div>
   </section>
 
   <!-- CHOOSE YOUR SIDE -->
   <section class="section">
-    <h2>Choose Your Side</h2>
-    <p style="color:var(--muted); margin-bottom:1.5rem;">Rome or Persia — two ancient empires, one strait. Your vessel flies that standard at its stern; every hostile boat flies the other.</p>
+    <div class="section-head">
+      <h4>Factions</h4>
+      <h2>Choose Your Side</h2>
+      <p>Rome or Persia — two ancient empires, one strait. Your vessel flies that standard at its stern; every hostile boat flies the other.</p>
+    </div>
     <div class="faction-grid">
       <div class="faction-card rome">
         <span class="faction-flag">
@@ -366,78 +209,62 @@
     </div>
   </section>
 
-  <!-- SHIPS TEASER -->
-  <section class="section">
-    <h2>Six Hulls. One Strait.</h2>
-    <p style="color:var(--muted); margin-bottom:1.5rem;">Earn salvage every run. Spend it to unlock faster, more powerful vessels.</p>
-    <div class="ships-row">
-      <div class="ship-card featured">
-        <div class="ship-name">TANKER</div>
-        <div class="ship-tagline">Slow, tough, and steady</div>
-        <div class="stat-row"><span class="stat-label">Hull</span><div class="stat-track"><div class="stat-fill" style="width:86%"></div></div></div>
-        <div class="stat-row"><span class="stat-label">Agility</span><div class="stat-track"><div class="stat-fill" style="width:57%"></div></div></div>
-        <div class="stat-row"><span class="stat-label">Magazine</span><div class="stat-track"><div class="stat-fill" style="width:50%"></div></div></div>
-        <div class="unlock-cost">◈ FREE — Starting Hull</div>
+  <!-- FLEET -->
+  <section class="feature-block flip">
+    <div class="fb-copy">
+      <h4>Progression</h4>
+      <h2>Build Your Fleet</h2>
+      <p>Every run banks salvage, win or lose. Spend it on faster, tougher, better-armed hulls.</p>
+      <div class="hull-list">
+        <div>Tanker <span>Free</span></div>
+        <div>Fishing Boat <span>◆ 400</span></div>
+        <div>Patrol Boat <span>◆ 600</span></div>
+        <div>Escort Frigate <span>◆ 1,500</span></div>
+        <div>Submarine <span>◆ 2,200</span></div>
+        <div>Aircraft Carrier <span>◆ 3,200</span></div>
       </div>
-      <div class="ship-card">
-        <div class="ship-name">FISHING BOAT</div>
-        <div class="ship-tagline">Pink, plucky, well-stocked</div>
-        <div class="stat-row"><span class="stat-label">Hull</span><div class="stat-track"><div class="stat-fill" style="width:68%"></div></div></div>
-        <div class="stat-row"><span class="stat-label">Agility</span><div class="stat-track"><div class="stat-fill" style="width:80%"></div></div></div>
-        <div class="stat-row"><span class="stat-label">Magazine</span><div class="stat-track"><div class="stat-fill" style="width:83%"></div></div></div>
-        <div class="unlock-cost">◆ 400 Salvage</div>
-      </div>
-      <div class="ship-card">
-        <div class="ship-name">PATROL BOAT</div>
-        <div class="ship-tagline">Fast, fragile, nimble</div>
-        <div class="stat-row"><span class="stat-label">Hull</span><div class="stat-track"><div class="stat-fill" style="width:50%"></div></div></div>
-        <div class="stat-row"><span class="stat-label">Agility</span><div class="stat-track"><div class="stat-fill" style="width:93%"></div></div></div>
-        <div class="stat-row"><span class="stat-label">Magazine</span><div class="stat-track"><div class="stat-fill" style="width:67%"></div></div></div>
-        <div class="unlock-cost">◆ 600 Salvage</div>
-      </div>
-      <div class="ship-card">
-        <div class="ship-name">ESCORT FRIGATE</div>
-        <div class="ship-tagline">Balanced warship, large magazine</div>
-        <div class="stat-row"><span class="stat-label">Hull</span><div class="stat-track"><div class="stat-fill" style="width:71%"></div></div></div>
-        <div class="stat-row"><span class="stat-label">Agility</span><div class="stat-track"><div class="stat-fill" style="width:73%"></div></div></div>
-        <div class="stat-row"><span class="stat-label">Magazine</span><div class="stat-track"><div class="stat-fill" style="width:83%"></div></div></div>
-        <div class="unlock-cost">◆ 1,500 Salvage</div>
-      </div>
-      <div class="ship-card">
-        <div class="ship-name">SUBMARINE</div>
-        <div class="ship-tagline">Slender and elusive</div>
-        <div class="stat-row"><span class="stat-label">Hull</span><div class="stat-track"><div class="stat-fill" style="width:61%"></div></div></div>
-        <div class="stat-row"><span class="stat-label">Agility</span><div class="stat-track"><div class="stat-fill" style="width:87%"></div></div></div>
-        <div class="stat-row"><span class="stat-label">Magazine</span><div class="stat-track"><div class="stat-fill" style="width:67%"></div></div></div>
-        <div class="unlock-cost">◆ 2,200 Salvage</div>
-      </div>
-      <div class="ship-card">
-        <div class="ship-name">AIRCRAFT CARRIER</div>
-        <div class="ship-tagline">Vast, slow, full air wing</div>
-        <div class="stat-row"><span class="stat-label">Hull</span><div class="stat-track"><div class="stat-fill" style="width:100%"></div></div></div>
-        <div class="stat-row"><span class="stat-label">Agility</span><div class="stat-track"><div class="stat-fill" style="width:47%"></div></div></div>
-        <div class="stat-row"><span class="stat-label">Magazine</span><div class="stat-track"><div class="stat-fill" style="width:100%"></div></div></div>
-        <div class="unlock-cost">◆ 3,200 Salvage</div>
-      </div>
-    </div>
-    <div style="text-align:center; margin-top:1.5rem;">
       <a href="ships.html" class="btn btn-outline">Full Ship Details →</a>
     </div>
+    <div class="fb-shot"><img src="assets/store/en/6_fleet-thumb.webp" width="480" height="853" loading="lazy" alt="The fleet screen showing the tanker with its hull, speed and salvo stats."></div>
   </section>
 
-  <!-- CTA BAND -->
-  <div class="cta-band">
-    <h2 style="margin-bottom:.5rem;">Enter the Strait</h2>
-    <p style="color:var(--muted); margin: 0 auto 1.5rem; max-width:45ch;">Free to download. No sign-in. No in-app purchases. Just you, your radar, and the corridor.</p>
-    <a href="https://apps.apple.com/app/id6785057111" target="_blank" class="btn btn-primary">Download Free on the App Store</a>
-    <div style="margin-top:1.25rem; font-size:.82rem; color:var(--muted); font-family:var(--font-mono);">
-      iOS 17.0+ · iPhone only · Portrait
+  <!-- RUNS -->
+  <section class="feature-block">
+    <div class="fb-copy">
+      <h4>Roguelike</h4>
+      <h2>Every Run Counts</h2>
+      <p>Permadeath runs of a few minutes. When the hull gives out, you see how far you got, how many threats you downed and what you salvaged — then it's straight back in.</p>
+      <p>No energy timers, no accounts, no in-app purchases. Just you, your radar and your best score.</p>
     </div>
+    <div class="fb-shot"><img src="assets/store/en/7_game_over-thumb.webp" width="480" height="853" loading="lazy" alt="The vessel-lost screen with distance, threats, score and salvage."></div>
+  </section>
+
+  <!-- GET IT -->
+  <div class="get-band">
+    <picture>
+      <img src="assets/store/band-radar.webp" width="424" height="500" loading="lazy" alt="">
+    </picture>
+    <img class="band-icon" src="assets/app-icon.webp" width="84" height="84" alt="">
+    <h2>Enter the Strait</h2>
+    <p>Free to download, no sign-in. Pick a side, pick a hull and see how far you get.</p>
+    <div class="store-badges">
+      <a href="https://apps.apple.com/app/id6785057111" target="_blank" rel="noopener">
+        <img src="assets/badges/app-store-en.svg" width="156" height="52" alt="Download on the App Store">
+      </a>
+      <a href="https://play.google.com/store/apps/details?id=com.aralel.straitofhormuz" target="_blank" rel="noopener">
+        <img src="assets/badges/google-play-en.png" width="175" height="52" alt="Get it on Google Play">
+      </a>
+    </div>
+    <div class="platforms">iPhone · iOS 17.0+ &nbsp;|&nbsp; Android 7.0+ · Portrait</div>
   </div>
 
 </main>
 
 <footer>
+  <div class="store-badges small">
+    <a href="https://apps.apple.com/app/id6785057111" target="_blank" rel="noopener"><img src="assets/badges/app-store-en.svg" width="120" height="40" alt="Download on the App Store" loading="lazy"></a>
+    <a href="https://play.google.com/store/apps/details?id=com.aralel.straitofhormuz" target="_blank" rel="noopener"><img src="assets/badges/google-play-en.png" width="135" height="40" alt="Get it on Google Play" loading="lazy"></a>
+  </div>
   <div class="footer-links">
     <a href="index.html">Home</a>
     <a href="how-to-play.html">How to Play</a>
@@ -450,6 +277,7 @@
     <a href="changelog.html">Changelog</a>
   </div>
   <div>© 2026 Aralel GmbH · <a href="mailto:games@aralel.com">games@aralel.com</a></div>
+  <div style="margin-top:.75rem; font-size:.7rem;">Apple and the Apple logo are trademarks of Apple Inc. Google Play and the Google Play logo are trademarks of Google LLC.</div>
 </footer>
 
 <script src="gallery.js" defer></script>
