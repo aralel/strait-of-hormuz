@@ -393,12 +393,15 @@ footer a:hover { color: var(--green); }
     min-height: 56px;
     flex-wrap: wrap;
     gap: .5rem 1rem;
-    padding-top: .6rem;
-    padding-bottom: .6rem;
+    padding: .6rem 1rem;
   }
-  .nav-links { margin-left: 0; width: 100%; gap: 1rem; }
-  .nav-links a { font-size: .72rem; }
-  .nav-lang { padding-left: .75rem; }
+  /* one row: tighter links, scroll sideways if a locale is still too wide */
+  .nav-links { margin-left: 0; width: 100%; gap: .3rem; flex-wrap: nowrap;
+    overflow-x: auto; scrollbar-width: none; }
+  .nav-links::-webkit-scrollbar { display: none; }
+  .nav-links li { flex: 0 0 auto; }
+  .nav-links a { font-size: .7rem; letter-spacing: 0; white-space: nowrap; }
+  .nav-lang { padding-left: .4rem; }
   h1 { font-size: 2rem; }
 }
 
@@ -725,7 +728,7 @@ footer .store-badges { justify-content: center; margin-bottom: 1.5rem; }
   text-shadow: 0 0 40px var(--green-glow); margin-bottom: 1.25rem;
 }
 .home-hero .lede { font-size: 1.15rem; color: var(--text); max-width: 34ch; margin-bottom: 1.75rem; }
-.hero-meta { margin-top: 1.25rem; font-family: var(--font-mono); font-size: .75rem;
+.hero-meta { margin-top: 1.25rem; font-family: var(--font-mono); font-size: .7rem;
   letter-spacing: .08em; color: var(--muted); text-transform: uppercase; }
 .hero-meta span + span::before { content: '·'; margin: 0 .6rem; color: var(--green-dim); }
 
@@ -748,6 +751,13 @@ footer .store-badges { justify-content: center; margin-bottom: 1.5rem; }
   .home-hero .lede { margin-left: auto; margin-right: auto; }
   .home-hero .store-badges { justify-content: center; }
   .hero-shots { height: 520px; min-height: 0; }
+}
+/* the three store badges share one row on phones */
+@media (max-width: 640px) {
+  .store-badges { flex-wrap: nowrap; gap: .5rem; }
+  .store-badges a { flex: 0 1 auto; min-width: 0; }
+  /* equal height: viewport minus page padding and gaps, over the badges' summed aspect ratios (~10) */
+  .store-badges img, .store-badges.small img { height: min(52px, calc((100vw - 4rem) / 10.2)); width: auto; }
 }
 @media (max-width: 480px) {
   .hero-shots { height: 420px; }
